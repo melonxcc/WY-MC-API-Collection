@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:40:02 GMT
+content-type: application/json
+content-length: 380
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767328802327
+server-activity-time: 1767328802
+server-time: 1767328802
+start-exec-time: 1767328802273
+vary: Accept-Encoding
+x-trace-id: UqD6WNFRDcci1ijWP3gg8nUiPJgr9Zy2
+ntes-trace-id: 584465cc78d7f832:584465cc78d7f832:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"system_serial_id":"xiaoyi202601021240023236z0Veh","code":200,"expireTime":1767336002,"refer":"https:\/\/g79.gmsdk.gameyw.netease.com\/sprite\/index?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjczMzYwMDIsInV1aWQiOiJzZXJ2ZXIuZzc5LjdiYjJmZjEwYWRkOTRjMDc4NGU5YmYyYTdkM2ZiNGJiIn0.byDs6cuXZfBkzwTgp6D_B1ttX3vFQty4j8ndXizc0hM","host":"https:\/\/g79.gmsdk.gameyw.netease.com","message":"success","token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjczMzYwMDIsInV1aWQiOiJzZXJ2ZXIuZzc5LjdiYjJmZjEwYWRkOTRjMDc4NGU5YmYyYTdkM2ZiNGJiIn0.byDs6cuXZfBkzwTgp6D_B1ttX3vFQty4j8ndXizc0hM"}}

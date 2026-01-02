@@ -1,0 +1,11 @@
+POST /update-group-top h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: daspaa99Kf45LXyu1
+x_trace_id: WMop2SBQ1lMssIf2CIwd5mWoqPqoJtyb
+content-type: application/json
+content-length: 43
+
+{"is_top": 1, "gid": "4684865225219631336"}

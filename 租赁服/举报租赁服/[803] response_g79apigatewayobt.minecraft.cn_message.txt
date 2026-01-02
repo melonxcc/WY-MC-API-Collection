@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 02:55:48 GMT
+content-type: application/json
+content-length: 585
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767322548578
+server-activity-time: 1767322548
+server-time: 1767322548
+start-exec-time: 1767322548552
+vary: Accept-Encoding
+x-trace-id: LlX87fN9wm1fAkBnFBqOtKoq3CK6JY8M
+ntes-trace-id: 11f0e847192dcb04:11f0e847192dcb04:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","summary_md5":"a77991713fc774fea201ac32b7074f41","entities":[{"mailid":"4684557547978292662","fromuid":"0","reward":[{"tp":203,"nb":1,"name":"\u4e2a\u4eba\u4e3b\u9875\u8d44\u6599\u5361","tips":"","jumpType":"","jumpTarget":"","id":"2030002","url":"https:\/\/x19.fp.ps.netease.com\/file\/66d985c07422d1549c410356JJo0wYdJ05","bag_item_id":2030002}],"received_reward":"0","create_time":"1766126412","isread":"0","mailtp":"2","mtype":2,"title":"\u606d\u559c\u7b49\u7ea7\u8fbe\u523015\u7ea7","duration":2592000,"nickname":"\u7cfb\u7edf"},{"mailid":"4684653940852777166","fromuid":"0","reward":[],"received_reward":"0","create_time":"1766502946","isread":"0","mailtp":"2","mtype":2,"title":"\u300a\u6211\u7684\u4e16\u754c\u300b\u57fa\u5ca9\u4e92\u901a\u7248\u6b63\u5f0f\u516c\u6d4b\uff01\u8de8\u5e73\u53f0\u7545\u73a9\uff0c\u7acb\u5373\u4e0b\u8f7d\u5f00\u542f\u65b0\u4e16\u754c\uff01","duration":2592000,"nickname":"\u7cfb\u7edf"},{"mailid":"4684863758706651691","fromuid":"0","reward":[],"received_reward":"0","create_time":"1767322547","isread":"0","mailtp":"0","mtype":2,"title":"\u4e3e\u62a5\u53d7\u7406\u901a\u77e5","duration":2592000,"nickname":"\u7cfb\u7edf"}]}

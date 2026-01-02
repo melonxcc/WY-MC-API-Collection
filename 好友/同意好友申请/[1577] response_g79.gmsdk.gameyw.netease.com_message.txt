@@ -1,0 +1,15 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:40:02 GMT
+content-type: application/json;charset=UTF-8
+content-length: 195
+set-cookie: cgi_ck=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjczMzYwMDIsInV1aWQiOiJzZXJ2ZXIuZzc5LjdiYjJmZjEwYWRkOTRjMDc4NGU5YmYyYTdkM2ZiNGJiIn0.byDs6cuXZfBkzwTgp6D_B1ttX3vFQty4j8ndXizc0hM; path=/; HttpOnly
+access-control-expose-headers: X-Trace-ID
+access-control-allow-credentials: true
+access-control-allow-origin: 0
+access-control-allow-methods: GET, POST
+access-control-allow-headers: Authorization,Content-Type,X-Trace-ID,request-origion,X-Requested-With
+x-trace-id: XlRc0Blafp5jg7RkgAOXfnKURh9emQJC
+ntes-trace-id: 23039235ad816b1d:23039235ad816b1d:0:0
+
+{"code":200,"requestId":"d6f6859d66586e89bee5720a0041ebcc","best":{"answer":"你的问题小精灵帮你解决","key":"mc_get_helloword"},"sessionTime":1767328802543,"answerSource":"ai_jingling"}

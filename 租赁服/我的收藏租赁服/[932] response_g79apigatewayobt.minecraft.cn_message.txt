@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 03:06:39 GMT
+content-type: application/json
+content-length: 380
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767323199276
+server-activity-time: 1767323199
+server-time: 1767323199
+start-exec-time: 1767323199252
+vary: Accept-Encoding
+x-trace-id: OXeog475UJBeYUqg1L3Gye8fEjZZ2Dzv
+ntes-trace-id: 5ce93143364978f7:5ce93143364978f7:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"entity_id":"4684863801070592414","name":"59941666","owner_id":3032013352,"visibility":0,"status":1,"icon_index":2,"capacity":10,"mc_version":"","player_count":1,"like_num":0,"server_type":"docker_new_guian","offset":0,"has_pwd":null,"image_url":null,"world_id":null,"min_level":"5","pvp":true,"server_name":"\u9ad8\u8d28\u5730\u94c1\u4e09\u89d2\u6d32N\u7684\u670d\u52a1\u5668"},{"entity_id":"4684863827034505495","name":"86453680","owner_id":3032012655,"visibility":0,"status":1,"icon_index":2,"capacity":10,"mc_version":"","player_count":1,"like_num":0,"server_type":"docker_new_guian","offset":1,"has_pwd":null,"image_url":null,"world_id":null,"min_level":"0","pvp":true,"server_name":"\u4e09\u89d2\u6d32\u8054\u52a8\u670d\u7684\u670d\u52a1\u5668"}],"total":2}

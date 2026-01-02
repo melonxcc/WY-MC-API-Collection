@@ -1,0 +1,12 @@
+POST /home-get-user-pet-detail h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+server: home
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: NL6mfyFoPbu6KPtq1
+x_trace_id: GnWWxmTVdid0n9STuHnotXZH455USpeV
+content-type: application/json
+content-length: 14
+
+{"pet_num": 1}

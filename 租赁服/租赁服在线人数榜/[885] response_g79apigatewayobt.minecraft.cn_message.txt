@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 03:02:37 GMT
+content-type: application/json
+content-length: 981
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767322957877
+server-activity-time: 1767322957
+server-time: 1767322957
+start-exec-time: 1767322957792
+vary: Accept-Encoding
+x-trace-id: g81homDzgqQOXzYMlKhKX8xhF6TV4HYb
+ntes-trace-id: 32791e8d5ee62560:32791e8d5ee62560:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","summary_md5":"768b3a5b7d4c15037fa1861c40f87470","entity":{"id":2716851158,"nickname":"\u7d19\u5343\u9e64","signature":"\u0f3a\u2740\u0d62\u5929\u7a7a\u4e4b\u57ce\u0d62\u2740\u0f3b \u670d\u52a1\u5668\u53f7:29765688","headImage":"https:\/\/g79-2.fp.ps.netease.com\/file\/686e636546bf578263981a20UwqovieE06","frame_id":"http:\/\/x19.fp.ps.netease.com\/file\/6503df9d40c02704657636bdyDftxTcs05","moment_id":"62773c69fcd24f32abd9ec36","public_flag":false,"pe_growth":{"lv":50,"exp":0,"need_exp":6230,"decorate":[55,42,68,40],"is_vip":0},"user_game_info":{"game-type":"0","game-id":"4RJXaWmYJwA=","game-info":"{\"is_free_play\": false, \"item_ids\": [\"10000003\", \"4662956270236594244\", \"4641493855769997416\", \"10000004\", \"4634134309906527450\", \"4646694800164136047\", \"4671981493743859026\", \"4637181552998230203\", \"4642705008867744544\", \"-100\"], \"room_name\": \"\\u66f4\\u597d\\u7684\\u4e16\\u754c\", \"id\": \"4RJXaWmYJwA=\", \"gameType\": \"Single\"}"},"friend_recommend":0,"friend_apply":1,"tag":[{"tag_id":201,"tag_name":"70\u540e","likes":0},{"tag_id":202,"tag_name":"80\u540e","likes":0},{"tag_id":203,"tag_name":"90\u540e","likes":0},{"tag_id":204,"tag_name":"00\u540e","likes":0}],"is_developer":false,"mark":"","is_friend":false,"today_liked":[],"statis_data":[{"type":1,"value":13736206,"visible":1},{"type":2,"value":2027876,"visible":1},{"type":3,"value":1643512,"visible":1},{"type":4,"value":163273,"visible":1},{"type":8,"value":19886951,"visible":1},{"type":9,"value":50861,"visible":1},{"type":5,"value":148,"visible":1},{"type":6,"value":563,"visible":1},{"type":7,"value":"","visible":1}],"homepage_bg":2030002,"visit_card_bg":2040003,"city_no":0,"recharge_vip_level":6,"recharge_vip_info":{"1":6,"5":1,"6":1,"7":1},"lbs_info":{"province":"\u6e56\u5357\u7701","city":"\u6c38\u5dde\u5e02","area":"\u7941\u9633\u53bf"}}}

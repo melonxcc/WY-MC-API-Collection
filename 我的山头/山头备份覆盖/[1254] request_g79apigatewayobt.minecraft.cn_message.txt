@@ -1,0 +1,11 @@
+POST /domain-server/rebuild-world-by-storage h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: vzl5aThqIeh1POu71
+x_trace_id: ppuIg9QRxtFR67riOKRN2xVsIEBkKGUn
+content-type: application/json
+content-length: 107
+
+{"storage_key": "1/2026-01-02/20260102120123_1.21.2-release_forclose.tar.gz", "sid": "4684366046798602394"}

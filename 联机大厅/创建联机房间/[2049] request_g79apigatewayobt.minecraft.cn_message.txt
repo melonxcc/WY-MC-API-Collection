@@ -1,0 +1,11 @@
+POST /item-channel/query/search-item-channel-list-by-id/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: rrssOTiqOS3ofG051
+x_trace_id: kvSJ01wEiJmqzg21aYlCd5SDT7IZdMvu
+content-type: application/json
+content-length: 59
+
+{"channel_id": 5, "item_id_list": ["10000003", "10000004"]}

@@ -1,0 +1,11 @@
+POST /rental-server-like/update h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2711443638
+user-token: KDohPGk5uv1hmq131
+x_trace_id: tGwRnyMPzGDZemnUHUOAa5Egd6S5EDaI
+content-type: application/json
+content-length: 50
+
+{"server_id": "4681422345813502335", "is_like": 0}

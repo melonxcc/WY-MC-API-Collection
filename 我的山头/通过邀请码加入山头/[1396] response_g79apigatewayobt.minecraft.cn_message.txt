@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:21:30 GMT
+content-type: application/json
+content-length: 508
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767327690831
+server-activity-time: 1767327690
+server-time: 1767327690
+start-exec-time: 1767327690799
+vary: Accept-Encoding
+x-trace-id: 6fNv7LoAcxYj4rotBTsJ4WNvrT4ge41l
+ntes-trace-id: 6dae4b080d921d29:6dae4b080d921d29:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"sid":"4683943021890563754","create_time":"1767327685","enter_time":"0","name":"\u6d6e\u70df\u9601_\u4e00\u68a6\u7684\u5c71\u5934","expire_time":1769004587,"status":1,"user_name":"\u6d6e\u70df\u9601_\u4e00\u68a6","user_id":"2755637512","show_status":1},{"sid":"4683957879133920229","create_time":"1766153604","enter_time":"0","name":"\u7a7a\u95f4\u7ad9\uff5c\u5c71\u5934\u751f\u5b58\u670d","expire_time":1769439376,"status":1,"user_name":"\u7f52\u62ab\u98ce\u4e44","user_id":"2347348301","show_status":1},{"sid":"4684346497489648599","create_time":"1765379780","enter_time":"1765394649","name":"skjshsu\u7684\u5c71\u5934","expire_time":1767980396,"status":0,"user_name":"skjshsuzuw","user_id":"2658106197","show_status":0},{"sid":"4684366046798602394","create_time":"1765378360","enter_time":"1766156892","name":"\u5c71\u5934\u540d\u5b57\u4fee\u6539","expire_time":1768056760,"status":1,"user_name":"\u6253\u621178\u77ed10\u5398\u7c73","user_id":"3019702719","show_status":1},{"sid":"4684758933013959633","create_time":"1767004429","enter_time":"0","name":"\u7a7a\u8c03\u5e95\u4e0b\u7684\u4eba\u7684\u5c71\u5934","expire_time":1769591472,"status":1,"user_name":"\u7a7a\u8c03\u5e95\u4e0b\u7684\u4eba","user_id":"2947535919","show_status":1}]}

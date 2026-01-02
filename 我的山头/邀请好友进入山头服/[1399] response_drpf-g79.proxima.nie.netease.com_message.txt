@@ -1,0 +1,13 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:22:52 GMT
+content-type: text/plain; charset=utf-8
+content-length: 2
+access-control-allow-headers: Content-Type, Gas3-Clientlog-Signature, X-Content-Type, X-Content-Encoding, X-Auth-User, X-Auth-Token
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-origin: *
+access-control-max-age: 300
+x-trace-id: df157f35a7cef97d9364a47da93e0cff
+ntes-trace-id: 855920daec8495c4:855920daec8495c4:0:0
+
+ok

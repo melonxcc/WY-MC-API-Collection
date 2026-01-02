@@ -1,0 +1,11 @@
+POST /change-group-name h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: Pfr7o2iour7qKyEp1
+x_trace_id: kf3ZNT8gG3Ue6CadwwyUt1Gq2rq4akQx
+content-type: application/json
+content-length: 88
+
+{"groupid": "4684865225219631336", "group_name": "\u4fee\u6539\u7fa4\u7ec4\u540d\u5b57"}

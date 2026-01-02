@@ -1,0 +1,11 @@
+POST /pe-user-item-purchase/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: Lepoonthr7mu7nxs1
+x_trace_id: 3AG7jZg2ubqwTc9fNMd9q2jG6SD7vf2G
+content-type: application/json
+content-length: 165
+
+{"channel_id": 5, "length": 30, "first_type_id": "1", "order_flag": 1, "filter_domain_server": 1, "offset": 0, "asc_flag": 0, "filter_type": [], "download_iids": []}

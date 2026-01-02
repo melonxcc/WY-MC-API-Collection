@@ -1,0 +1,8 @@
+POST / h2
+host: drpf-g79.proxima.nie.netease.com
+user-agent: libhttpclient/1.0.0.0
+content-type: text/plain
+content-length: 1312
+accept-encoding: gzip
+
+{"is_emulator": "None", "jf_gameid": "None", "ip": "None", "app_ver": "3.6.5.282689", "country_code": 86, "device_level": 2, "transid": "None", "is_oversea_ip": false, "uid": "2876973428", "network": "CHANNEL_UNKNOW", "login_channel": "netease", "oaid": "None", "app_channel": "netease.wyzymnqsd_cps_dev", "role_id": "2876973428", "source": "netease_p2", "location": "None", "server_message": "", "engine_ver": "3.6.5.282689", "sead": "rZIyhvMyZ2xi6NQCcmPaPKs0jRl4PdblSMGV9lYByNvB0V84LVNucs2MaMttSQtDIgxvLfiJztdjVKwhR5g7beQOV3Nw49PImrvfYfdGz0kUVIxsGmfZuDGETSqiydmBSMJnoiueOLhUMSqdq08pfPLz3AgocDqzn0ACFq0vOFpiQOBUzcdVybLz7N7gogO2JGluqIgH196V9xJ5LF8IUTdvo2TetahFWTMREkjO8cjNDuomNcGnEG5XFso7ABnV", "type": "Friend", "patch_ver": "3.6.27.285626", "testFlag": false, "os_name": "android", "account_id": "aibgmcg3ngbfqnqg@netease.win.163.com", "server_code": -1, "role_name": "7891\u7231\u73a9mc", "is_root": "None", "ui_page": "server_replay_friend_apply", "imei": "None", "WebServerUrl": "https://g79mclobt.minecraft.cn", "search_text": "", "device_model": "HONOR BVL-AN20", "patchVersion": "None", "server": "https://g79obtapigtcoregray.minecraft.cn", "project": "g79", "udid": "63989d14cdd45c3d", "caid": "None", "mac_addr": "02:00:00:00:00:00", "account_user_name": "None", "os_ver": "12", "launch_type": "cocos"}

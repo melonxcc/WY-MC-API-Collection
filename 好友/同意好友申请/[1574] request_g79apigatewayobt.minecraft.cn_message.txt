@@ -1,0 +1,11 @@
+POST /user-multi-friends-with-detail h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: 77omdzRo6oq6q2k51
+x_trace_id: 8ghxPpR0LH65YjkPRCAgVjuT3s15Bf2P
+content-type: application/json
+content-length: 22
+
+{"fids": [2948095270]}

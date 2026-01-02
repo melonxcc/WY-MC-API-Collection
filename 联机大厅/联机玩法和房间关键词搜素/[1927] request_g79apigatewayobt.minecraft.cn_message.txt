@@ -1,0 +1,11 @@
+POST /pe-item/query/search-lobby-res-by-keyword h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: KK897j24IDgomi3r1
+x_trace_id: hScJYXwatV3ZjsobGkKh6eZwytvNcPj4
+content-type: application/json
+content-length: 76
+
+{"length": 10, "asc_flag": 1, "sort_type": 1, "keyword": "PVP", "offset": 0}

@@ -1,0 +1,8 @@
+POST / h2
+host: drpf-g79.proxima.nie.netease.com
+user-agent: libhttpclient/1.0.0.0
+content-type: text/plain
+content-length: 1575
+accept-encoding: gzip
+
+{"is_emulator": "None", "jf_gameid": "None", "ip": "None", "common_int2": 0, "game_session_id": "", "common_int3": 0, "app_ver": "3.6.5.282689", "country_code": 86, "uid": "3019702719", "device_level": 2, "transid": "None", "is_oversea_ip": false, "isp_name": "", "sead": "eeaKl92CNS2lQZBg1PgtOhw4ShWcuadECKNAs6BHYPEhFMUR1nmTZlp92gdcyhKnVkAdMU6NYUPiOkt3IcyHUiXt22zPZKebuvpUrhopOxMLu7Um89RCmK9Rl2zjUGaAoCn0qnkJluCUghaiKIZOQJmOavmzaXXgJzyt7n2AGRqWadoLrHoAhAfwYtlV5pPg8xDS15nRZsEKxmuCyPA7UBnDDFDWew9gmo46kG0oiIWV39rrlqy1g5VXpkJwa5cI", "os_ver": "12", "network": "CHANNEL_UNKNOW", "login_channel": "netease", "oaid": "None", "app_channel": "netease.wyzymnqsd_cps_dev", "role_id": "3019702719", "source": "netease_p2", "patch_ver": "3.6.27.285626", "msg": "", "engine_ver": "3.6.5.282689", "extra_info": "{}", "type": "user_log", "location": "None", "common_int1": 0, "testFlag": false, "os_name": "android", "account_id": "aibgso4gi2kxtjam@netease.win.163.com", "is_root": "None", "role_name": "\u6253\u621178\u77ed10\u5398\u7c73", "imei": "None", "WebServerUrl": "https://g79mclobt.minecraft.cn", "common_str2": "", "sub_type": "", "common_str1": "", "main_type": "ui_click", "device_model": "HONOR BVL-AN20", "patchVersion": "None", "operate_type": "\u79df\u8d41\u670d-\u7ba1\u7406\u670d\u52a1\u5668-\u4e16\u754c\u8bbe\u7f6e\u7f16\u8f91", "project": "g79", "udid": "63989d14cdd45c3d", "caid": "None", "mac_addr": "02:00:00:00:00:00", "account_user_name": "None", "server": "https://g79obtapigtcoregray.minecraft.cn", "error_code": "", "common_str3": "", "launch_type": "cocos"}

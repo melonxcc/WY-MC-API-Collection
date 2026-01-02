@@ -1,0 +1,11 @@
+POST /transfer-room/get-room-chat-group-id h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: Neo76nw4qrs5rTZg1
+x_trace_id: JKNtrIGxkQbcmDX0zowEIwvGRMAjoNYZ
+content-type: application/json
+content-length: 19
+
+{"hid": 2876973428}

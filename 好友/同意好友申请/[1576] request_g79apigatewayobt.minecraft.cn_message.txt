@@ -1,0 +1,11 @@
+POST /get-gm-token/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: r2k6NL84PiHoaD4g1
+x_trace_id: UqD6WNFRDcci1ijWP3gg8nUiPJgr9Zy2
+content-type: application/json
+content-length: 128
+
+{"os": "android", "pet_icon": "https://x19.fp.ps.netease.com/file/677ab99bc0c1673fd3cad0d5U2FriL0z06", "refer": "/sprite/index"}

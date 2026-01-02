@@ -1,0 +1,11 @@
+POST /interface/gameSprite/v2/answer?q=mc_get_helloword&ismanual=0&from=sprite&method=manual&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjczMzYwMDIsInV1aWQiOiJzZXJ2ZXIuZzc5LjdiYjJmZjEwYWRkOTRjMDc4NGU5YmYyYTdkM2ZiNGJiIn0.byDs6cuXZfBkzwTgp6D_B1ttX3vFQty4j8ndXizc0hM h2
+host: g79.gmsdk.gameyw.netease.com
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: r7mvaTm6KK7ufeo91
+x_trace_id: XlRc0Blafp5jg7RkgAOXfnKURh9emQJC
+content-type: application/json
+content-length: 2
+
+{}

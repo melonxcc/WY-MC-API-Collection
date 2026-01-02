@@ -1,0 +1,648 @@
+h2 200
+date: Fri, 02 Jan 2026 05:08:38 GMT
+server: ATS
+last-modified: Tue, 16 Dec 2025 03:06:51 GMT
+etag: "3235-6460904e80218-gzip"
+accept-ranges: bytes
+cache-control: max-age=180
+expires: Fri, 02 Jan 2026 05:11:38 GMT
+vary: Accept-Encoding
+content-encoding: gzip
+access-control-allow-origin: *
+content-length: 554
+content-type: text/plain
+age: 75
+
+[
+    {
+        "status": 3,
+        "ip": "45.253.166.172",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8365,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.166.172",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9365,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.166.189",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8367,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.166.189",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9367,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.166.197",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8373,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.166.197",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9373,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.177.75",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8404,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.177.75",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9404,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.177.89",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8411,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.177.89",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9411,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.177.113",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8415,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.177.113",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9415,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.177.118",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8420,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.177.118",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9420,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.177.131",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8430,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.177.131",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9430,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.177.123",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8422,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.177.123",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9422,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.177.114",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8416,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.177.114",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9416,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.177.146",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8431,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.177.146",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9431,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.177.115",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8417,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.177.115",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9417,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.177.129",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8428,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.177.129",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9428,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.177.72",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8438,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.177.72",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9438,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    },
+    {
+        "status": 3,
+        "ip": "45.253.177.154",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 8439,
+        "SignalWebPort" : 8899,
+        "ServerType": "dockerA",
+        "WebPort": 18000,
+        "ports": [
+            10000,
+            10001,
+            10002,
+            10003,
+            10004,
+            10005,
+            10006,
+            10007
+        ]
+    },
+    {
+        "status": 0,
+        "ip": "45.253.177.154",
+        "Isp_Enabled": 1,
+        "batchNew": 1,
+        "batch": 1,
+        "id": 9439,
+        "SignalWebPort" : 8900,
+        "ServerType": "dockerB",
+        "WebPort": 18001,
+        "ports": [
+            10008,
+            10009,
+            10010,
+            10011,
+            10012,
+            10013,
+            10014,
+            10015     
+        ]
+    }
+]
+

@@ -1,0 +1,11 @@
+POST /domain-server/join-server-with-invite-code h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: aiDsYP9qdGw8POo81
+x_trace_id: 0wWGVFbGrgo20TDX9nLpUGuobzrLjeLh
+content-type: application/json
+content-length: 23
+
+{"code": "2DD1694FAEA"}

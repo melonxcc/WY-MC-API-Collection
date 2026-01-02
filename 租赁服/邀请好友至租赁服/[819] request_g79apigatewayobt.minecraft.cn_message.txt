@@ -1,0 +1,12 @@
+POST /user-allfriends-with-detail h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+hpack: 1
+user-agent: libhttpclient/1.0.0.0
+user-id: 2711443638
+user-token: PmG7OGl5aCkpomrq1
+x_trace_id: fcZBH8wheeLCYr0P5edMIata3sxTjVbz
+content-type: application/json
+content-length: 2
+
+{}

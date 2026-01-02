@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 03:31:07 GMT
+content-type: application/json
+content-length: 464
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767324667879
+server-activity-time: 1767324667
+server-time: 1767324667
+start-exec-time: 1767324667857
+vary: Accept-Encoding
+x-trace-id: WpuJPAye6ER9MJaKzqcqPtIWsac6Yhd4
+ntes-trace-id: e5064a41f1f05732:e5064a41f1f05732:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"entity_id":"4684271786255223982","world_id":"8xi35esjt76sdfvao7sara","owner_id":"3019702719","name":"38826720","brief_summary":"","icon_index":4,"active_time":1765010156,"expire_time":1767602156,"begin_time":1767324076,"meal_id":"73","mc_version":"1.21.2-release","capacity":4,"status":1,"visibility":2,"active_components":[],"update_active_components":[],"player_count":0,"server_type":"docker_new_guian","has_pwd":"0","pwd":"","image_url":"","like_num":"2","job_type":null,"step":0,"percent":0,"min_level":5,"pvp":true,"save_size":392,"server_name":"\u6253\u621178\u77ed10\u5398\u7c73\u7684\u670d\u52a1\u5668","used_memory":0,"allow_memory_size":2097152}],"total":1}

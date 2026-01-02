@@ -1,0 +1,11 @@
+POST /rental-server-backup-upload/create-async h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: PDx9aP98OH0oOD3v1
+x_trace_id: MQv8sDbG2KN5tXLPB0gxbNy0738vuV7R
+content-type: application/json
+content-length: 121
+
+{"backup_id": 1, "world_id": "8xi35esjt76sdfvao7sara", "backup_name": "\u5907\u4efd\u540d", "sid": "4684271786255223982"}

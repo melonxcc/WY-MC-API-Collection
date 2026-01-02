@@ -1,0 +1,11 @@
+POST /user-reply-friend/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: ODzmmo4smmrqfSmo1
+x_trace_id: exA8OVQvRsSEx1OBXqMTYr064NTdMxo2
+content-type: application/json
+content-length: 95
+
+{"accept_ui": "\u8054\u7cfb\u4eba-\u597d\u53cb\u7533\u8bf7", "accept": true, "fid": 2948095270}

@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:26:38 GMT
+content-type: application/json
+content-length: 213
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767327998451
+server-activity-time: 1767327998
+server-time: 1767327998
+start-exec-time: 1767327998350
+vary: Accept-Encoding
+x-trace-id: ejsFH6FJyDogZTysfeMQM7RKTF1qAt59
+ntes-trace-id: a88252f952fc135e:a88252f952fc135e:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"entity_id":"2972310800","personal_page_view_count":85,"personal_page_like_count":4,"video_view_count":0,"game_purchase_count":2,"component_purchase_count":0,"friend_cnt":20,"public_user_fans_cnt":0,"my_public_follow_cnt":4,"has_like":false}}

@@ -1,0 +1,11 @@
+POST /get-all-groups/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: mizv7676r794eTwm1
+x_trace_id: 4o1hr1znh0UgHxBoIIQn7CgUjt7ybH0e
+content-type: application/json
+content-length: 2
+
+{}

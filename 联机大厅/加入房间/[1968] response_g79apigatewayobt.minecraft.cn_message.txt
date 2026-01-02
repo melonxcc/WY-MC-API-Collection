@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 05:07:52 GMT
+content-type: application/json
+content-length: 113
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767330472896
+server-activity-time: 1767330472
+server-time: 1767330472
+start-exec-time: 1767330472873
+vary: Accept-Encoding
+x-trace-id: N3mSVXLdYEjwbVPql3Fxh4rnW2FFvlQr
+ntes-trace-id: 97545a55c1c44845:97545a55c1c44845:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"chat_group_id":"4684865685866714860"}}

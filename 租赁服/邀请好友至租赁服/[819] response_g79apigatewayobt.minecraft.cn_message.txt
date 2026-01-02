@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 02:59:45 GMT
+content-type: application/json
+content-length: 661
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767322785734
+server-activity-time: 1767322785
+server-time: 1767322785
+start-exec-time: 1767322785649
+vary: Accept-Encoding
+x-trace-id: fcZBH8wheeLCYr0P5edMIata3sxTjVbz
+ntes-trace-id: dd59e653408e5716:dd59e653408e5716:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","summary_md5":"e123c96f7ceae4058fccbe794baccefd","entities":[27,"uid","nickname","headImage","frame_id","chat_bubble_id","background_id","signature","tLogout","tLogin","login_channel","pe_growth","other_uid","online_status","online_pcpe","online_type","main_city_no","recharge_vip_info","recharge_vip_level","recharge_benefit_level","moment_id","public_flag","cid","mark","is_top","top_create_time","top_update_time","game_info",2890856899,"ugvvqq","https:\/\/g79-2.fp.ps.netease.com\/file\/695555b7696735318b4396b6KyeakGPv07","https:\/\/x19.fp.ps.netease.com\/file\/68ac1f2f5183878c5b9d7f55d3e4iiiz06",0,0,"","1767290984","1767289890","netease",{"exp":68,"lv":23,"decorate":[],"msg_background_id":0,"chat_bubble_id":0,"is_vip":false,"is_vip_expr":false,"need_exp":510},0,"",0,1,0,{},0,0,null,false,0,"",-1,0,0,[],2924939597,"\u8096\u7d2b\u971e\u971e","https:\/\/x19.fp.ps.netease.com\/file\/5a34dec5143cfa291b739852zKvxVooW","https:\/\/x19.fp.ps.netease.com\/file\/5b0621055e602717a0751356PB1UpiEr",0,0,"","1736775565","1736774467","huawei",{"exp":0,"lv":1,"decorate":[],"msg_background_id":0,"chat_bubble_id":0,"is_vip":false,"is_vip_expr":false,"need_exp":100},0,"",0,1,0,{},0,0,"676fe5726d7b0208aafea1a5",false,0,"",-1,0,0,[]]}

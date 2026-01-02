@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 03:37:02 GMT
+content-type: application/json
+content-length: 220
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767325022189
+server-activity-time: 1767325022
+server-time: 1767325022
+start-exec-time: 1767325021872
+vary: Accept-Encoding
+x-trace-id: cbk6uzjJ9tsf2sC3Jbs3xMznycCkwHrK
+ntes-trace-id: fa166b730529e25a:fa166b730529e25a:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"entity_id":"4684271786255223982","world_id":"8xi35esjt76sdfvao7sara","save_size":392,"mc_size":443404,"gamewrapper_host":"7.141.49.165","gamewrapper_port":27526,"allow_size":3145728,"allow_memory_size":2097152,"min_level":5}}

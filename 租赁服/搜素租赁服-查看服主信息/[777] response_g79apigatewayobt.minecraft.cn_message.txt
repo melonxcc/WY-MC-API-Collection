@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 02:44:27 GMT
+content-type: application/json
+content-length: 728
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767321867148
+server-activity-time: 1767321867
+server-time: 1767321867
+start-exec-time: 1767321867110
+vary: Accept-Encoding
+x-trace-id: kVovrZw1DycvBVFlGgapHT9Zpq6DupDz
+ntes-trace-id: ddec87fb2c722ee4:ddec87fb2c722ee4:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"entity_id":"701052523","server_id":"4681422345813502335","user_id":"2577082829","name":"v\u83ab\u590f\u590fv","status":0,"create_ts":1765986331,"delete_ts":0,"headImage":"https:\/\/x19.fp.ps.netease.com\/file\/6853c08da750d0227d2222fec13c294906","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/6863cb22a2559cd8b4b49277XyuVlAsJ06","pe_growth":{"exp":1492,"lv":45,"decorate":[],"msg_background_id":0,"chat_bubble_id":0,"is_vip":false,"is_vip_expr":false,"need_exp":4190},"is_online":true},{"entity_id":"707343210","server_id":"4681422345813502335","user_id":"3031347531","name":"WUXIE_BOT21","status":0,"create_ts":0,"delete_ts":0,"headImage":"https:\/\/x19.fp.ps.netease.com\/file\/5a34e0777f9d2a8a4ea3d36eza31LhW3","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/5b0621055e602717a0751356PB1UpiEr","pe_growth":{"exp":46,"lv":8,"decorate":[],"msg_background_id":0,"chat_bubble_id":0,"is_vip":false,"is_vip_expr":false,"need_exp":180},"is_online":true},{"entity_id":"640460944","server_id":"4681422345813502335","user_id":"2665779596","name":"\u54a7\u5b89","status":0,"create_ts":1756258551,"delete_ts":0,"headImage":"https:\/\/g79-2.fp.ps.netease.com\/file\/66926e72f3e2f2d29d9aabb3cIfY7yGt05","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/68515d636612bb424681df81uQ0PwEvz06","pe_growth":{"exp":1102,"lv":39,"decorate":[],"msg_background_id":0,"chat_bubble_id":0,"is_vip":false,"is_vip_expr":false,"need_exp":2430},"is_online":true},{"entity_id":"700862859","server_id":"4681422345813502335","user_id":"2848087373","name":"\u5927\u5927\u767da\u54c8\u54c8\u54c8","status":0,"create_ts":1765941849,"delete_ts":0,"headImage":"https:\/\/x19.fp.ps.netease.com\/file\/5a34e09ca7f252df68c974d3i3rv7YsD","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/5b0621055e602717a0751356PB1UpiEr","pe_growth":{"exp":157,"lv":42,"decorate":[],"msg_background_id":0,"chat_bubble_id":0,"is_vip":false,"is_vip_expr":false,"need_exp":3230},"is_online":true},{"entity_id":"706395528","server_id":"4681422345813502335","user_id":"2910623657","name":"\u5929\u59291027b","status":0,"create_ts":0,"delete_ts":0,"headImage":"https:\/\/x19.fp.ps.netease.com\/file\/5a34e0777f9d2a8a4ea3d36eza31LhW3","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/5b0621055e602717a0751356PB1UpiEr","pe_growth":{"exp":707,"lv":40,"decorate":[],"msg_background_id":0,"chat_bubble_id":0,"is_vip":false,"is_vip_expr":false,"need_exp":2680},"is_online":true}],"total":100}

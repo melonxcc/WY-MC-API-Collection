@@ -1,0 +1,21 @@
+h2 200
+server: Tengine
+content-type: text/json; charset=utf-8
+content-length: 20
+date: Thu, 01 Jan 2026 20:18:31 GMT
+access-control-allow-origin: *
+cache-control: public, max-age=86400
+ntes-trace-id: cf5d2c3e14e2a214:cf5d2c3e14e2a214:0:1
+x-trace-id: 19bd420a9d0c788419b1369379e7b04b
+via: cache20.l2cn3059[0,0,200-0,H], cache3.l2cn3059[0,0], cache7.cn6352[0,0,200-0,H], cache7.cn6352[2,0]
+age: 29414
+ali-swift-global-savetime: 1767298711
+x-cache: HIT TCP_HIT dirn:9:39756852
+x-swift-savetime: Fri, 02 Jan 2026 04:24:51 GMT
+x-swift-cachetime: 57220
+access-control-expose-headers: *
+x-cache-ip: 2409:8c44:b00:ff17:3::7f5
+timing-allow-origin: *
+eagleid: b7cc559b17673281253658607e
+
+{"review_status": 0}

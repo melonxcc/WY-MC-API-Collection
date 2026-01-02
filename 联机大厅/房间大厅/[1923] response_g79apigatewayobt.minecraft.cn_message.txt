@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 05:03:50 GMT
+content-type: application/json
+content-length: 566
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767330230718
+server-activity-time: 1767330230
+server-time: 1767330230
+start-exec-time: 1767330230689
+vary: Accept-Encoding
+x-trace-id: r4a6MguBVMTEFyoc0SIZGWX4NG5c3GpC
+ntes-trace-id: 9f95f8ae45b8b1b6:9f95f8ae45b8b1b6:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"uid":2882498371,"nickname":"\u67ff\u5b50\u7092\u9e21\u86cb\u5bb8","headImage":"https:\/\/g79-2.fp.ps.netease.com\/file\/67b729cc772b7d41663e3fc0ZxilGtic06","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/68ac1f2f5183878c5b9d7f55d3e4iiiz06","chat_bubble_id":88,"background_id":0,"signature":"\u963f\u5df4\u963f\u5df4\u3002","tLogout":"1767330202","tLogin":"1767330202","login_channel":"xiaomi_app","pe_growth":{"exp":4887,"lv":47,"decorate":[],"msg_background_id":0,"chat_bubble_id":88,"is_vip":false,"is_vip_expr":false,"need_exp":4940},"other_uid":0,"online_status":"{\"status\":1,\"hint\":\"\"}","online_pcpe":2,"online_type":1,"main_city_no":0,"recharge_vip_info":{},"recharge_vip_level":0,"recharge_benefit_level":0,"moment_id":"6654104ca4a4b501eb58f4fa","public_flag":false,"cid":0,"mark":"","is_top":-1,"top_create_time":0,"top_update_time":0,"game_info":{"game-type":false,"game-id":false,"game-info":false}}]}

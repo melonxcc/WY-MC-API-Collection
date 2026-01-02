@@ -1,0 +1,11 @@
+POST /my-rental-server/update h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: LKmoe3SuObrq6ij71
+x_trace_id: qx3el7hygWWTdmUMN6HAw69gKRgRX7bx
+content-type: application/json
+content-length: 195
+
+{"server_id": "4684271786255223982", "server_name": null, "min_level": null, "visibility": null, "pwd": null, "image_url": "https://g79.fp.ps.netease.com/file/668c9f6e9852041056d33954l2WVz7Om05"}

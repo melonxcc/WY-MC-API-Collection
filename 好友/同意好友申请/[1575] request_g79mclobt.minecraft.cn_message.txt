@@ -1,0 +1,10 @@
+POST /user-allfriends h2
+host: g79mclobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: OPorbP6uru58ri8h1
+content-type: application/json
+content-length: 54
+
+{"with_game_state": false, "with_dynamic_head_img": 1}

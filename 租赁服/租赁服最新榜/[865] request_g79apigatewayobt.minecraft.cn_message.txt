@@ -1,0 +1,11 @@
+POST /rental-server/query/available-by-sort-type h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2711443638
+user-token: aChsovvmLDimozzq1
+x_trace_id: HYAoiSJZOHME5Xp1t0PTINHVwxNfJaay
+content-type: application/json
+content-length: 46
+
+{"sort_type": 2, "order_type": 0, "offset": 0}

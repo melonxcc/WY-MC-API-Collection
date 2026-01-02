@@ -1,0 +1,11 @@
+POST /user-search-friend/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: o3xtro9pL2Aouzo11
+x_trace_id: iSaxobolvFOfhLYWghwlikMSS3K8zRvn
+content-type: application/json
+content-length: 68
+
+{"name_or_mail": "\u6124\u6012\u7684\u8304\u5b50\u70e4\u5730\u74dc"}

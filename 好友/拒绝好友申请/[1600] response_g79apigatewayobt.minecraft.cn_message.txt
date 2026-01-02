@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:41:43 GMT
+content-type: application/json
+content-length: 576
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767328903565
+server-activity-time: 1767328903
+server-time: 1767328903
+start-exec-time: 1767328903522
+vary: Accept-Encoding
+x-trace-id: MmKdpfceecHWNevUq51yHKQcW1IMRlwh
+ntes-trace-id: fa2b3441d1aeed0e:fa2b3441d1aeed0e:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"uid":2750851958,"nickname":"\u8ff7\u5931\u7279\u7f8a","headImage":"https:\/\/x19.fp.ps.netease.com\/file\/68523032068eed682dd404d6wdKHrm1B06","frame_id":"http:\/\/x19.fp.ps.netease.com\/file\/67eb93e22dd82c0f97a925bdjXC3HP2J06","chat_bubble_id":0,"background_id":0,"signature":"","tLogout":"1767328078","tLogin":"1767328078","login_channel":"netease","pe_growth":{"exp":687,"lv":45,"decorate":[],"msg_background_id":0,"chat_bubble_id":0,"is_vip":false,"is_vip_expr":false,"need_exp":4190},"other_uid":0,"online_status":"{\"status\":1,\"hint\":\"\"}","online_pcpe":2,"online_type":1,"main_city_no":0,"recharge_vip_info":{"1":2},"recharge_vip_level":2,"recharge_benefit_level":0,"moment_id":"631c36ab1c00f10c0032684a","public_flag":false,"cid":0,"mark":"","is_top":-1,"top_create_time":0,"top_update_time":0,"game_info":{"game-type":false,"game-id":false,"game-info":false},"intimacy_value":18,"intimacy_level":0,"intimacy_relation":0}]}

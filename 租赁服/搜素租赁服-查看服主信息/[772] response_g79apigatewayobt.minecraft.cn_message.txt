@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 02:44:26 GMT
+content-type: application/json
+content-length: 410
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767321866094
+server-activity-time: 1767321866
+server-time: 1767321866
+start-exec-time: 1767321866075
+vary: Accept-Encoding
+x-trace-id: UeGW1DUv65BHxDroT6G7ks1lhntDAybY
+ntes-trace-id: c352dc7fff3c8e1f:c352dc7fff3c8e1f:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"entity_id":"4681422345813502335","name":"44809929","owner_id":2272202527,"visibility":0,"status":1,"icon_index":4,"capacity":20,"mc_version":"1.21.2-release","player_count":5,"like_num":7857316,"server_type":"docker_new_guian","offset":null,"has_pwd":"0","image_url":"https:\/\/g79-3.fp.ps.netease.com\/file\/68a71d5e9f6070c476904bf66qedWiGx06","world_id":"chi1z2ootdaozv14j1inkg","min_level":"0","pvp":true,"server_name":"\u4e91\u96fe\u57ce\u5168\u7f51\u6700\u5f3a\u7a7a\u5c9b\u670d"}],"total":1}

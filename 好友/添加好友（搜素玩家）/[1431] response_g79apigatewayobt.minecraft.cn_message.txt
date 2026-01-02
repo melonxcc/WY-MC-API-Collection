@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:26:38 GMT
+content-type: application/json
+content-length: 125
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767327998364
+server-activity-time: 1767327998
+server-time: 1767327998
+start-exec-time: 1767327998349
+vary: Accept-Encoding
+x-trace-id: rMimTo62fihxRPa7hnBlrtk4BEb00Qpb
+ntes-trace-id: e40bdb96b2ed1b12:e40bdb96b2ed1b12:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"achievement_score":"670","current_medal_id_list":[]}}

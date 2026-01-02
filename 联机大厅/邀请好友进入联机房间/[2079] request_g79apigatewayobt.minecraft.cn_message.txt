@@ -1,0 +1,11 @@
+POST /send-lobby-invite-notice h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: ummvv3i7OTpgou941
+x_trace_id: YcpUSwUbkFSXwoACjujnDUkH3jObtXBc
+content-type: application/json
+content-length: 81
+
+{"invite_uids": [2948095270], "item_id": "", "room_id": 831311, "invite_type": 1}

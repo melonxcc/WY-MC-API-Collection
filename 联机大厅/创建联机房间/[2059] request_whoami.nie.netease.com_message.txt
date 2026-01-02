@@ -1,0 +1,8 @@
+GET /v6 h2
+host: whoami.nie.netease.com
+accept-encoding: gzip
+content-type: text/plain
+user-agent: libhttpclient/1.0.0.0
+x-auth-product: g79
+x-auth-token: token.2lDAzQpjVyqN
+

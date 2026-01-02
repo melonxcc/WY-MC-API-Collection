@@ -1,0 +1,11 @@
+POST /group-invite h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: aborYGiomm2vKX1p1
+x_trace_id: 2m2SOW4s8eBX4Dpljiv8z9fzpvvLQPQG
+content-type: application/json
+content-length: 75
+
+{"invite_list": [2970599606, 2658106197], "groupid": "4684865225219631336"}

@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 03:02:37 GMT
+content-type: application/json
+content-length: 599
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767322957814
+server-activity-time: 1767322957
+server-time: 1767322957
+start-exec-time: 1767322957754
+vary: Accept-Encoding
+x-trace-id: 2u2ZHihEpFNaCm8uCDEUzV6KrLvZrQ3D
+ntes-trace-id: 755a750e8fa0eab7:755a750e8fa0eab7:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","summary_md5":"0baae6c524be75084f9abef8ed3e118f","entity":{"id":2581780031,"nickname":"\u5c0f\u679c\u5b50\u5730\u94c1","signature":"","headImage":"https:\/\/x19.fp.ps.netease.com\/file\/5a34e09ca7f252df68c974d3i3rv7YsD","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/676a6b7c62da6af27f87d4eelXmiKKMF06","moment_id":"64c9ff50307be3184cca8e7d","public_flag":false,"pe_growth":{"lv":44,"exp":2912,"need_exp":3850,"decorate":[],"is_vip":0},"user_game_info":{"game-type":false,"game-id":false,"game-info":false},"friend_recommend":1,"friend_apply":1,"tag":[],"is_developer":false,"mark":"","is_friend":false,"today_liked":[],"statis_data":[{"type":1,"value":1210295,"visible":1},{"type":2,"value":18629,"visible":1},{"type":3,"value":14141,"visible":1},{"type":4,"value":4021,"visible":1},{"type":8,"value":1195736,"visible":1},{"type":9,"value":6360,"visible":1},{"type":5,"value":9,"visible":1},{"type":6,"value":33,"visible":1},{"type":7,"value":"","visible":1}],"homepage_bg":0,"visit_card_bg":0,"city_no":0,"recharge_vip_level":6,"recharge_vip_info":{"1":6,"5":1,"6":1,"7":1}}}

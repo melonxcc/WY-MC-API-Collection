@@ -1,0 +1,11 @@
+POST /domain-server/get-invite-list h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: 7n0poyl9v7o9un8g1
+x_trace_id: MELMbUjKoILa0f4M9dDULhwUf9UTabjJ
+content-type: application/json
+content-length: 2
+
+{}

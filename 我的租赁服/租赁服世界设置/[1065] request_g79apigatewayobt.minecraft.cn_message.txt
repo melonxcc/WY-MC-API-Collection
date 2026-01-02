@@ -1,0 +1,11 @@
+POST /rental-server-world-settings/get h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: dzX6OnR7df00oqor1
+x_trace_id: K9AOxBOF4uGExjNYHTe6F2z2dLQRu8mp
+content-type: application/json
+content-length: 74
+
+{"server_id": "4684271786255223982", "world_id": "8xi35esjt76sdfvao7sara"}

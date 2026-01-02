@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 05:00:02 GMT
+content-type: application/json
+content-length: 209
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767330002941
+server-activity-time: 1767330002
+server-time: 1767330002
+start-exec-time: 1767330002926
+vary: Accept-Encoding
+x-trace-id: biVa9D3UK7yjdYtSGGN9leX9oJi9XE10
+ntes-trace-id: fca9e6f1251b8197:fca9e6f1251b8197:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"2942715936":{"exp":1426,"lv":40,"decorate":[],"msg_background_id":0,"chat_bubble_id":88,"is_vip":false,"is_vip_expr":false,"need_exp":2680},"2846525274":{"exp":1491,"lv":42,"decorate":[64],"msg_background_id":0,"chat_bubble_id":31,"is_vip":false,"is_vip_expr":false,"need_exp":3230}}}

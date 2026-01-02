@@ -1,0 +1,11 @@
+POST /domain-server/update-invite-code h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: ou4p6v7672zqPXs01
+x_trace_id: 6D6SSn55GHhYHtB2Z0yb0zjcbfxc04y2
+content-type: application/json
+content-length: 106
+
+{"expire_time": 1767338094, "permission": "11111111", "code": "3312C7D730D", "sid": "4684366046798602394"}

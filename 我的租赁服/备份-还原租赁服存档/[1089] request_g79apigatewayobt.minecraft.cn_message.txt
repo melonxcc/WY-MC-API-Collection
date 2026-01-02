@@ -1,0 +1,11 @@
+POST /rental-server-backup/query/search-by-server h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: qq57dDp3NDymPfum1
+x_trace_id: j12T4oG3IMgiizuRFxg1j4a6Hzv1C9N2
+content-type: application/json
+content-length: 68
+
+{"world_id": "8xi35esjt76sdfvao7sara", "sid": "4684271786255223982"}

@@ -1,0 +1,11 @@
+POST /get-currency-online/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: ICzuojgrdzVtmzwo1
+x_trace_id: 0CD5j2pGaqvPtSWwCbpZDwaHsfj6mO96
+content-type: application/json
+content-length: 2
+
+{}

@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:42:49 GMT
+content-type: application/json
+content-length: 988
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767328969494
+server-activity-time: 1767328969
+server-time: 1767328969
+start-exec-time: 1767328969426
+vary: Accept-Encoding
+x-trace-id: YBxCqqt9IMrCWwyxZQkCQcWAI70nrQlw
+ntes-trace-id: 6101bca447772e8d:6101bca447772e8d:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"skin_type":{"type":"skin"},"skin_data":{"item_id":"4669142714301129293"},"persona_data":{},"screen_config":{"0":{"item_id":"4678035083648071279","outfit_level":null,"behaviour_uuid":"23a86395-0c53-4659-9aa1-6b89706a17bb","effect_mtypeid":3,"effect_stypeid":13},"1":{"item_id":"4680532974575149407","outfit_level":2,"behaviour_uuid":"ddf15aa9-19ac-4d8c-b7e7-1e23348f4312","effect_mtypeid":3,"effect_stypeid":3},"2":{"item_id":"4668593641501355536","outfit_level":1,"behaviour_uuid":"8120678b-fdd8-4f4f-bb91-3108ca3904c3","effect_mtypeid":3,"effect_stypeid":3},"3":{"item_id":"4663836240660594523","outfit_level":0,"behaviour_uuid":"242ec16e-8a81-47ee-b884-4d12fb4d4adc","effect_mtypeid":3,"effect_stypeid":3},"4":{"item_id":"4660269400421789763","outfit_level":null,"behaviour_uuid":"4104a2e3-c89f-42e6-906f-3d06bd3afa1b","effect_mtypeid":2,"effect_stypeid":2},"5":{"item_id":"4676600532553572194","outfit_level":2,"behaviour_uuid":"b183094e-0822-412b-b6c2-bc3f7abe20f5","effect_mtypeid":3,"effect_stypeid":11},"6":{"item_id":"4676600532660675246","outfit_level":2,"behaviour_uuid":"949787ad-bce8-4e0e-9a28-cf8fe56e2e9d","effect_mtypeid":3,"effect_stypeid":10},"7":{"item_id":"4676459475099282411","outfit_level":1,"behaviour_uuid":"1c37d33a-54f9-4da7-9b56-7b369b86f693","effect_mtypeid":3,"effect_stypeid":11},"8":{"item_id":"4678279044322648188","outfit_level":1,"behaviour_uuid":"9e801cbd-19d4-45c9-a420-0807da5ce57d","effect_mtypeid":3,"effect_stypeid":10},"9":{"item_id":"4668838418547209980","outfit_level":null,"behaviour_uuid":"828b7607-ef3d-44be-b566-cc99ee1e1724","effect_mtypeid":4,"effect_stypeid":4},"10":{"item_id":"4675711932451499974","outfit_level":0,"behaviour_uuid":"5d1e4850-e28b-4340-a225-07e9822a8422","effect_mtypeid":3,"effect_stypeid":10},"11":{"item_id":"4675796101042359482","outfit_level":0,"behaviour_uuid":"1cdffc35-862e-460f-b1b7-f743b5022237","effect_mtypeid":3,"effect_stypeid":11},"12":{"item_id":"4681087358811711625","outfit_level":null,"behaviour_uuid":"04d5fbdd-57e7-48be-9daf-10ba65e9e2ea","effect_mtypeid":3,"effect_stypeid":9},"13":{"item_id":"4680532973705679376","outfit_level":null,"behaviour_uuid":"3c9cc09e-6862-4d4f-9105-2eac96a83c26","effect_mtypeid":1,"effect_stypeid":1},"14":{"item_id":"4656197721392963886","outfit_level":0,"behaviour_uuid":"fd635f27-c7cd-4e96-8533-c8d25f2bd78f","effect_mtypeid":6,"effect_stypeid":12},"15":{"item_id":"4674894128072698013","outfit_level":2,"behaviour_uuid":"f63a897d-8571-46a7-8401-1a90d30fa900","effect_mtypeid":6,"effect_stypeid":12}},"outfit_type":{},"personal_open":{"resRecommend":1},"personal_ad_open":{"adRecommend":1},"personal_tags":{"tags":["all"]},"bag_item":{"homepage":2140010}}}

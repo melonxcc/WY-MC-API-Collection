@@ -1,0 +1,11 @@
+POST /friend-ship/get-together-recent-player h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: vnz5dX90rrstvGHs1
+x_trace_id: qx3RP7u7SXdogS6FlzQYqweSMcdGASh5
+content-type: application/json
+content-length: 91
+
+{"is_new": true, "length": 6, "version": 1, "tab": 0, "offset": 6, "isYouthProtect": false}

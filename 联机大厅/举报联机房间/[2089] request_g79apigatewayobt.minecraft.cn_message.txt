@@ -1,0 +1,11 @@
+POST /user-moment-report h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: 7jzodDp1PbpoPHyv1
+x_trace_id: gW9VfTQTGWWwLKsheN9MsDhyeU5mpCiy
+content-type: application/json
+content-length: 282
+
+{"msg": {"room_id": "831311", "re_uid": "2876973428", "re_nickName": "7891\u7231\u73a9mc", "type": "\u672c\u5730\u8054\u673a", "message": "", "room_name": "\u623f\u95f4\u53f7:831311", "detail": "\u4e3e\u62a5\u8054\u673a\u623f\u95f4", "owner_id": 2876973428}, "type": "\u5176\u4ed6"}

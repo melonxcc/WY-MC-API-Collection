@@ -1,0 +1,11 @@
+POST /rental-server/query/available-friend-server h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2711443638
+user-token: eSkpfDjq6ouoOW371
+x_trace_id: Vn1OKC5mmkyvAW2X53EFgDgjRPKclWUY
+content-type: application/json
+content-length: 70
+
+{"sort_type": 0, "world_name_key": null, "order_type": 0, "offset": 0}

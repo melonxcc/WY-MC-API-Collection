@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 03:36:56 GMT
+content-type: application/json
+content-length: 530
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767325016981
+server-activity-time: 1767325016
+server-time: 1767325016
+start-exec-time: 1767325016966
+vary: Accept-Encoding
+x-trace-id: c74gswbZNXUfgWGtjo3VnVh20lCUsgz6
+ntes-trace-id: 8ed24ebdb775004c:8ed24ebdb775004c:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"entity_id":"8xi35esjt76sdfvao7sara-1","world_id":"8xi35esjt76sdfvao7sara","backup_id":1,"backup_ts":1767325010,"backup_name":"\u5907\u4efd\u540d","backup_size":392,"version":"1.21.2-release","server_properties":{"level-name":"world","level-seed":"","level-type":"FLAT","generate-structures":true,"pvp":true,"gamemode":1,"difficulty":0,"spawn-protection":16,"force-gamemode":false,"spawn-animals":true,"spawn-monsters":true,"spawn-npcs":true,"enable-command-block":false,"op-permission-level":3,"hardcore":false,"allow-cheats":true,"white-list":false,"language":"zh_CN","quantized-position":"true","compression-algorithm":"zlibstream","max-players":4,"server-id":4684271786255223982,"server-name":"38826720","hostnum":8000,"owner-id":3019702719},"active_components":[],"update_active_components":[],"is_processing":false}],"total":1}

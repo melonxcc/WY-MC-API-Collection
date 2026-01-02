@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:09:07 GMT
+content-type: application/json
+content-length: 447
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767326947017
+server-activity-time: 1767326947
+server-time: 1767326947
+start-exec-time: 1767326946995
+vary: Accept-Encoding
+x-trace-id: VWMHXVa4mJoQRmVxtdaUDwjlk3E865qo
+ntes-trace-id: f49f6e94fbd3fdb6:f49f6e94fbd3fdb6:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"sid":"4684366046798602394","world_id":"4684366046798602394","server_type":"domain_pool_guian","uid":3019702719,"name":"\u5c71\u5934\u540d\u5b57\u4fee\u6539","desc":"\u5c71\u5934\u63cf\u8ff0\u4fee\u6539","backup_id":0,"create_time":1765378360,"expire_time":1768056760,"capacity":4,"status":0,"auto_recharge":0,"send_close_tip_mail":"0","next_auto_recharge_time":"1768056760","active_type":1,"goods_id":"x19.domain_ad_server_V2","last_start_time":1767326467,"current_capacity":2,"vanity_number":"97036694","mcserver_version":"1.21.2","recycle_number":"","last_machine":"7.129.35.175","show_status":"0","server_properties":[],"active_components":[],"version":"1.21.2","last_enter_time":1766156892,"online_count":0}}

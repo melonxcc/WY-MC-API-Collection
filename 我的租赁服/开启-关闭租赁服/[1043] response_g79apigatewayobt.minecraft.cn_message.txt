@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 03:32:15 GMT
+content-type: application/json
+content-length: 130
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767324735872
+server-activity-time: 1767324735
+server-time: 1767324735
+start-exec-time: 1767324735712
+vary: Accept-Encoding
+x-trace-id: dJFhrsw9QysQXm4DttZXjfFX9rqy5Rf7
+ntes-trace-id: c380e05d0163e2b3:c380e05d0163e2b3:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"entity_id":"4684271786255223982","status":8,"version":"1.21.2"}}

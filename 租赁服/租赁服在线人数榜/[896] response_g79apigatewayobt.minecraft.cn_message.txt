@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 03:02:38 GMT
+content-type: application/json
+content-length: 642
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767322958258
+server-activity-time: 1767322958
+server-time: 1767322958
+start-exec-time: 1767322958190
+vary: Accept-Encoding
+x-trace-id: wOdERwOHvkV7p72enILzqKQROT2bxlDG
+ntes-trace-id: 46146d3aac856f3:46146d3aac856f3:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","summary_md5":"2996b8fda1780b1f215e7b8a25a5985f","entity":{"id":2845835848,"nickname":"cha_diao","signature":"\u8336 \u96d5","headImage":"https:\/\/x19.fp.ps.netease.com\/file\/5a34e0546f04948551d3b8e2lfWViVeZ","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/5b0621055e602717a0751356PB1UpiEr","moment_id":"65598806479da0311c0153fb","public_flag":false,"pe_growth":{"lv":40,"exp":842,"need_exp":2680,"decorate":[],"is_vip":0},"user_game_info":{"game-type":false,"game-id":false,"game-info":false},"friend_recommend":1,"friend_apply":1,"tag":[{"tag_id":201,"tag_name":"70\u540e","likes":0},{"tag_id":202,"tag_name":"80\u540e","likes":0},{"tag_id":203,"tag_name":"90\u540e","likes":0},{"tag_id":204,"tag_name":"00\u540e","likes":0}],"is_developer":false,"mark":"","is_friend":false,"today_liked":[],"statis_data":[{"type":1,"value":2215292,"visible":1},{"type":2,"value":55511,"visible":1},{"type":3,"value":21759,"visible":1},{"type":4,"value":15924,"visible":1},{"type":8,"value":2252835,"visible":1},{"type":9,"value":9047,"visible":1},{"type":5,"value":17,"visible":1},{"type":6,"value":64,"visible":1},{"type":7,"value":"","visible":1}],"homepage_bg":0,"visit_card_bg":0,"city_no":0,"recharge_vip_level":4,"recharge_vip_info":{"1":4,"5":1,"6":1}}}

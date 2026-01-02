@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:42:49 GMT
+content-type: application/json
+content-length: 232
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767328969377
+server-activity-time: 1767328969
+server-time: 1767328969
+start-exec-time: 1767328969360
+vary: Accept-Encoding
+x-trace-id: CuMNXfdZ26CzYzkzYLtBgZ1kYXgsvaVB
+ntes-trace-id: e4fcc48d008a768b:e4fcc48d008a768b:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"items":[{"uid":"2876973428","bag_item_id":"1030001","num":"0","type":"112","extra":"[]","create_time":1733014122,"update_time":1737648523,"expire_time":0,"obtain_time":1737648523},{"uid":"2876973428","bag_item_id":"2030002","num":"1","type":"203","extra":"[]","create_time":1727149194,"update_time":1727149194,"expire_time":0,"obtain_time":1727149194}],"total":2}}

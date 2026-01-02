@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:01:08 GMT
+content-type: application/json
+content-length: 1137
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767326468558
+server-activity-time: 1767326468
+server-time: 1767326468
+start-exec-time: 1767326468466
+vary: Accept-Encoding
+x-trace-id: FduM3TgXZOWd4BX53Wy7HDjUakoiqrfa
+ntes-trace-id: b8aa320b869218c3:b8aa320b869218c3:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"sid":"4684366046798602394","world_id":"oqzldxeprxgmjaghkrnrog","server_type":"domain_pool_guian","uid":3019702719,"name":"\u5c71\u5934\u540d\u5b57\u4fee\u6539","desc":"\u5c71\u5934\u63cf\u8ff0\u4fee\u6539","backup_id":1,"create_time":1765378360,"expire_time":1768056760,"capacity":4,"status":1,"auto_recharge":0,"send_close_tip_mail":"0","next_auto_recharge_time":"1768056760","active_type":1,"goods_id":"x19.domain_ad_server_V2","last_start_time":1767326467,"current_capacity":4,"vanity_number":"97036694","mcserver_version":"1.21.2","recycle_number":"","last_machine":"7.129.35.175","show_status":"1","server_properties":{"pvp":true,"GameType":0,"gamemode":0,"hardcore":false,"language":"zh_CN","Generator":1,"LevelName":"\u6211\u7684\u4e16\u754c","alwaysday":false,"domobloot":true,"RandomSeed":5818670695542502754,"difficulty":2,"dofiretick":true,"level-name":"world","level-seed":"","level-type":"DEFAULT","spawn-npcs":true,"white-list":true,"domain-game":true,"dotiledrops":true,"mobgriefing":true,"tntexplodes":true,"allow-cheats":false,"doentitydrops":true,"domobspawning":true,"keepinventory":false,"spawn-animals":true,"doweathercycle":true,"force-gamemode":false,"spawn-monsters":true,"dodaylightcycle":true,"randomtickspeed":1,"showcoordinates":false,"spawn-protection":16,"bonusChestEnabled":0,"data_driven_items":false,"data_driven_biomes":false,"quantized-position":"true","generate-structures":true,"naturalregeneration":true,"startWithMapEnabled":0,"commandblocksenabled":true,"enable-command-block":false,"respawnblocksexplode":true,"compression-algorithm":"zlibstream","upcoming_creator_features":false,"villager_trades_rebalance":false,"netease-official-client-mods":[],"default-player-permission-level":"visitor"},"active_components":[],"backup_name":"\u6211\u7684\u4e16\u754c","version":"1.21.2","backup_ts":"1765378367","server_host":"1.95.236.16","server_port":12613,"cmcc_server_host":"117.187.184.174","ctcc_server_host":"111.124.198.174","cucc_server_host":"220.197.38.174","cmcc_server_port":12613,"ctcc_server_port":12613,"cucc_server_port":12613,"lifecycle":"RUNNING","state":"OPEN","last_enter_time":1766156892,"online_count":0}}

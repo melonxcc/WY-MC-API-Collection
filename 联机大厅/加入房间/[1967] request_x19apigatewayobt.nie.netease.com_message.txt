@@ -1,0 +1,8 @@
+POST /diagnostic-log h2
+host: x19apigatewayobt.nie.netease.com
+user-agent: libhttpclient/1.0.0.0
+content-type: text/plain
+content-length: 192
+accept-encoding: gzip
+
+{"code": 0, "uid": 2876973428, "tag2": "3.6.5.282689", "tag3": "3.6.27.285626", "project": "g79", "phase": "rn_join_room_succ", "message": "", "type": "TanLobbyClient", "tag1": "netease_andr"}

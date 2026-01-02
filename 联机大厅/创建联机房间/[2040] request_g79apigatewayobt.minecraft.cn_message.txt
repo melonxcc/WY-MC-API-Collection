@@ -1,0 +1,11 @@
+POST /online-lobby-room/query/get-slogan-config h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: r2jmuqotvv1077s51
+x_trace_id: NG6vjvNKfjGRv8K6VN79h3UirOBb85Sz
+content-type: application/json
+content-length: 2
+
+{}

@@ -1,0 +1,11 @@
+POST /room-with-friend h2
+host: g79mcltransfer.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 
+user-token: 
+x_trace_id: ydjE3k6tMQl8LUR9K8ADkiCzQjnZts6f
+content-type: application/json
+content-length: 42
+
+{"total": 7, "tag": -1, "uid": 2876973428}

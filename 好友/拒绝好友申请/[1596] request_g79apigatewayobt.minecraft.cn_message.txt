@@ -1,0 +1,11 @@
+POST /friend-ship/intimacy-apply-list h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: YHz7Kf1go3wsu3g51
+x_trace_id: ALLC7QC7G7pgIY0wJ1oUGKtrYlqOeTuP
+content-type: application/json
+content-length: 27
+
+{"length": 30, "offset": 0}

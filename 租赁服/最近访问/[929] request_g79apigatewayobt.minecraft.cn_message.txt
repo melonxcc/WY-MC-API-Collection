@@ -1,0 +1,11 @@
+POST /rental-server/query/recent-visit-server h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2711443638
+user-token: v7oouosor2jqKSi71
+x_trace_id: CGGIIkJJIt7umyiYUXovrxw19bHVE3xd
+content-type: application/json
+content-length: 13
+
+{"offset": 0}

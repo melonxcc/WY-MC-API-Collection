@@ -1,0 +1,11 @@
+POST /domain-server/update-server-game-settings h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: 7mmuLDioODwo7mmu1
+x_trace_id: CEkhE8SSp7JWHZ6I2eiUJfshZJpRRHpA
+content-type: application/json
+content-length: 786
+
+{"server_properties": {"pvp": true, "tntexplodes": true, "Generator": 1, "keepinventory": false, "GameType": 0, "villager_trades_rebalance": false, "alwaysday": false, "showcoordinates": false, "RandomSeed": 2996513492885211262, "bonusChestEnabled": 0, "data_driven_items": false, "data_driven_biomes": false, "randomtickspeed": 1, "commandblocksenabled": true, "respawnblocksexplode": true, "domobloot": true, "upcoming_creator_features": false, "LevelName": "\u6211\u7684\u4e16\u754c", "dotiledrops": true, "difficulty": 2, "allow-cheats": false, "dodaylightcycle": true, "mobgriefing": true, "domobspawning": true, "naturalregeneration": true, "startWithMapEnabled": 0, "dofiretick": true, "doweathercycle": true, "doentitydrops": true}, "backup_id": 1, "sid": "4684366046798602394"}

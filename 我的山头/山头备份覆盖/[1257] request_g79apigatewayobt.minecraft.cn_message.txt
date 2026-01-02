@@ -1,0 +1,11 @@
+POST /domain-server/update-server-game-settings h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: fbo6eDn6mvtodPvo1
+x_trace_id: MR1ddLLuLGTXlqzuYbqmnatTCAxdbR1G
+content-type: application/json
+content-length: 1275
+
+{"server_properties": {"pvp": true, "quantized-position": "true", "enable-command-block": false, "Generator": 1, "randomtickspeed": 1, "keepinventory": false, "GameType": 0, "naturalregeneration": true, "domain-game": true, "tntexplodes": true, "villager_trades_rebalance": false, "hardcore": false, "showcoordinates": false, "RandomSeed": 5818670695542502754, "bonusChestEnabled": 0, "respawnblocksexplode": true, "data_driven_biomes": false, "gamemode": 0, "spawn-animals": true, "commandblocksenabled": true, "data_driven_items": false, "spawn-protection": 16, "domobloot": true, "upcoming_creator_features": false, "alwaysday": false, "dotiledrops": true, "LevelName": "\u6211\u7684\u4e16\u754c", "level-type": "DEFAULT", "compression-algorithm": "zlibstream", "generate-structures": true, "difficulty": 2, "default-player-permission-level": "visitor", "allow-cheats": false, "dodaylightcycle": true, "mobgriefing": true, "spawn-monsters": true, "language": "zh_CN", "force-gamemode": false, "spawn-npcs": true, "domobspawning": true, "netease-official-client-mods": [], "startWithMapEnabled": 0, "white-list": true, "level-name": "world", "dofiretick": true, "level-seed": "", "doweathercycle": true, "doentitydrops": true}, "backup_id": 1, "sid": "4684366046798602394"}

@@ -1,0 +1,11 @@
+POST /user-apply-friend/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: rXR5fXws7v88PKtp1
+x_trace_id: 1A7mloooTqjTmpfeZgA7xix32J8uLHO9
+content-type: application/json
+content-length: 136
+
+{"comment": "\u6253\u621178\u77ed10\u5398\u7c73", "add_type": 5, "message": "", "add_ui": "\u597d\u53cb\u641c\u7d22", "fid": 2972310800}

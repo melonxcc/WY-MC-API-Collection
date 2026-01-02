@@ -1,0 +1,8 @@
+POST / h2
+host: netlink-sigma.proxima.nie.netease.com
+user-agent: libhttpclient/1.0.0.0
+content-type: text/plain
+content-length: 501
+accept-encoding: gzip
+
+{"speed_host": "117.147.225.18", "login_status": 0, "linktest_id": "63989d14cdd45c3d-1767330421", "timestamp": 1767330421, "login_err": 0, "harbor_err": 0, "testlog": 0, "origin_port": 10005, "origin_host": "45.253.177.154", "resume_game": false, "server_id": null, "udid": "63989d14cdd45c3d", "speed_port": 10005, "login_tag": "cmcc", "harbor_tag": "https://impression.update.netease.com/lighten/atlas_g79_hangzhou-cmcc.txt", "role_id": null, "project": "g79", "harbor_cost": 0, "type": "multilogin"}

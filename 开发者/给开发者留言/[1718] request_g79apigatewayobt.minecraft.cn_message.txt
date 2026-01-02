@@ -1,0 +1,11 @@
+POST /pe-developer-homepage-comment/commit_homepage_comment h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: um5o6uro6oquOW3s1
+x_trace_id: AKfYojWH51TwTHSqYxxmPeyi6yPLoSKP
+content-type: application/json
+content-length: 62
+
+{"comment": "\u7559\u8a00", "developer_info_id": "8462472309"}

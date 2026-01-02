@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:26:35 GMT
+content-type: application/json
+content-length: 430
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767327995953
+server-activity-time: 1767327995
+server-time: 1767327995
+start-exec-time: 1767327995917
+vary: Accept-Encoding
+x-trace-id: iSaxobolvFOfhLYWghwlikMSS3K8zRvn
+ntes-trace-id: e06b4bd1979c165e:e06b4bd1979c165e:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"uid":2972310800,"nickname":"\u6124\u6012\u7684\u8304\u5b50\u70e4\u5730\u74dc","headImage":"https:\/\/x19.fp.ps.netease.com\/file\/6852304e2606f95e3f7b1b6aAvjOejKR06","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/5b0621055e602717a0751356PB1UpiEr","moment_id":"686418bd96afaf172c9ba600","public_flag":false,"online_status":"","online_pcpe":0,"online_type":2,"game_info":[],"tLogout":1767321703,"pe_growth":{"exp":596,"lv":30,"decorate":[],"msg_background_id":0,"chat_bubble_id":83,"is_vip":false,"is_vip_expr":false,"need_exp":900},"recharge_vip_info":{"1":3},"recharge_vip_level":3}]}

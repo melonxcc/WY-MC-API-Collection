@@ -1,0 +1,11 @@
+POST /my-rental-server/initialize h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: PPmqOfq6KPtp7opt1
+x_trace_id: KdtALb5ZiWQnkYIGVvAcv3q9uRxrSwK4
+content-type: application/json
+content-length: 225
+
+{"official_mods": null, "async": 1, "server_id": "4684271786255223982", "server_properties": {"pvp": true, "level-type": 0, "gamemode": 0, "difficulty": 0, "allow-cheats": false, "level-seed": ""}, "server_version": "1.21.2"}

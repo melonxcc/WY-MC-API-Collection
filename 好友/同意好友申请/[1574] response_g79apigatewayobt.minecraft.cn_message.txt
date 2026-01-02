@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:40:02 GMT
+content-type: application/json
+content-length: 944
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767328802157
+server-activity-time: 1767328802
+server-time: 1767328802
+start-exec-time: 1767328802102
+vary: Accept-Encoding
+x-trace-id: 8ghxPpR0LH65YjkPRCAgVjuT3s15Bf2P
+ntes-trace-id: cf5026c794fa187c:cf5026c794fa187c:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"uid":2948095270,"nickname":"Ankino","headImage":"https:\/\/g79-2.fp.ps.netease.com\/file\/6955d4727c094241372c303cDpdFQXtc07","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/684c06fd976b4efd0640c897z4hApiRd06","chat_bubble_id":95,"background_id":0,"signature":"\u6027\u522b\u7537\uff0c\u751f\u65e512\uff0c26\u3002\u5f00\u53d1\u8005\u8d26\u53f7:\u661f\u9645\u96c6\u56e2\u3002\uff08\u6ca1\u53d1\u8868\u8fc7\u6a21\u7ec4\uff09 \n","tLogout":"1767328585","tLogin":"1767327476","login_channel":"netease","pe_growth":{"exp":106,"lv":29,"decorate":[],"msg_background_id":0,"chat_bubble_id":95,"is_vip":false,"is_vip_expr":false,"need_exp":830},"other_uid":"800611622","online_status":"{\"status\":1,\"hint\":\"\"}","online_pcpe":2,"online_type":1,"main_city_no":0,"recharge_vip_info":{"1":3},"recharge_vip_level":3,"recharge_benefit_level":3,"moment_id":"67ceefb2204374044259684b","public_flag":false,"cid":0,"mark":"","is_top":-1,"top_create_time":0,"top_update_time":0,"game_info":{"game-type":"1","game-id":"464449","game-info":"{\"room_name\": \"464449\", \"pvp\": 1, \"min_level\": 0, \"item_ids\": [\"4648202448785560509\", \"4672543369411342845\", \"4677653728618123498\", \"4666353902960027665\", \"4680468340672681520\", \"4663652983825091846\", \"4681729339706965356\", \"4667218959490738237\", \"4683823933685767337\", \"4682767719369862023\"], \"protocol_id\": 39, \"lobbyType\": 1, \"level_id\": \"NkRXaYtmGwA=\", \"privacy_type\": 1, \"game_type\": 0, \"gameType\": \"TanLobbyServer\", \"max_count\": 5, \"platform\": 0, \"room_id\": 464449, \"voice\": 0, \"id\": 464449, \"tags\": [], \"owner_id\": 2948095270}"}}]}

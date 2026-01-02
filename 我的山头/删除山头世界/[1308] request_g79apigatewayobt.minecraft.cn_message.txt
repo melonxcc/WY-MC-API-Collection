@@ -1,0 +1,11 @@
+POST /domain-server/get-server-backup-list h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: KzW4IWk4PD04fLrq1
+x_trace_id: SMspzbODSWTVswaQH4ezoZXUlt0L8aLs
+content-type: application/json
+content-length: 30
+
+{"sid": "4684366046798602394"}

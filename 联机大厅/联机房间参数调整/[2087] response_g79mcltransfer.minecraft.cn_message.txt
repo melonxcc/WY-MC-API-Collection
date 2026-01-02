@@ -1,0 +1,13 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 05:12:09 GMT
+content-type: application/json
+content-length: 362
+access-control-allow-methods: GET,POST,OPTIONS
+access-control-allow-origin: *
+access-control-max-age: 3600
+content-encoding: gzip
+x-trace-id: DGZdlcJryCba8XHjs5QyrQ4DzYGDAyJd
+ntes-trace-id: fe38d473f2b87693:fe38d473f2b87693:0:1
+
+{"code":0,"info":{"name":"831311","type":1,"cnt":2,"tag_ids":[1],"need_password":false,"slogan":"来和我一起玩吧！","members":null,"recommend_v2":false,"mod_id_list":[],"owner_ping":3,"perf_lv":3,"room_unique_id":"3570453581447121","cap":27,"srv":8428,"tips":"\u0000\u000cGlNXaRu2bgA=\u0000\u0000\u0004test\u0000\u0000'","version":39,"platform":2,"item_ids":[],"developer_id":0,"level":14,"pvp":1,"permission":0,"created_at":0},"pc_cpp_version":39,"pc_rtx_version":17}

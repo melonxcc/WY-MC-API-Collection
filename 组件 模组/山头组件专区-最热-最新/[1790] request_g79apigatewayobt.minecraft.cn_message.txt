@@ -1,0 +1,11 @@
+POST /domain-server/get-server-component-pool h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: eLh3YP8ouHdh7oot1
+x_trace_id: rL6bwnWxVMn75mtVZM8Rui20qmhRioqu
+content-type: application/json
+content-length: 87
+
+{"filter_iid_list": null, "sort_type": 0, "first_type": "0", "length": 30, "offset": 0}

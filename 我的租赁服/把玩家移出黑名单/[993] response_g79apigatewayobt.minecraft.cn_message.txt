@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 03:24:54 GMT
+content-type: application/json
+content-length: 372
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767324294821
+server-activity-time: 1767324294
+server-time: 1767324294
+start-exec-time: 1767324294799
+vary: Accept-Encoding
+x-trace-id: zHlrKG0KwMldgiapN3JllVTMHi07UiPT
+ntes-trace-id: dee3a76fb7126923:dee3a76fb7126923:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"entity_id":"707952219","server_id":"4684271786255223982","user_id":"2888376177","name":"\u98ce\u683c\u5c04\u7bad","status":1,"create_ts":0,"delete_ts":0,"headImage":"https:\/\/x19.fp.ps.netease.com\/file\/5a34e0777f9d2a8a4ea3d36eza31LhW3","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/5b0621055e602717a0751356PB1UpiEr","pe_growth":{"exp":11,"lv":8,"decorate":[],"msg_background_id":0,"chat_bubble_id":0,"is_vip":false,"is_vip_expr":false,"need_exp":180},"is_online":false}],"total":100}

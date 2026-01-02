@@ -1,0 +1,13 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 05:07:04 GMT
+content-type: application/json
+content-length: 337
+access-control-allow-methods: GET,POST,OPTIONS
+access-control-allow-origin: *
+access-control-max-age: 3600
+content-encoding: gzip
+x-trace-id: xAyDrUsnD3bhGMMFe642kX7Dg9MsrJFH
+ntes-trace-id: 26d0ec420b1fee2a:26d0ec420b1fee2a:0:1
+
+{"code":0,"info":{"name":"619326","type":0,"cnt":4,"tag_ids":[],"need_password":false,"slogan":"一起玩生存","members":null,"recommend_v2":false,"mod_id_list":[],"owner_ping":3,"perf_lv":3,"room_unique_id":"2659985697781906","cap":10,"srv":8439,"tips":"\u0000\u000cfd1VaVZdVwA=\u0000\u0000\u0004test\u0000\u0000'","version":39,"platform":2,"item_ids":[],"developer_id":0,"level":0,"pvp":1,"permission":1,"created_at":0},"pc_cpp_version":39,"pc_rtx_version":17}

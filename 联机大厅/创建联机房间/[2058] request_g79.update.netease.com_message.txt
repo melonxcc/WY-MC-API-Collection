@@ -1,0 +1,6 @@
+GET /transferserver_obt_new.list h2
+host: g79.update.netease.com
+content-type: text/plain
+user-agent: libhttpclient/1.0.0.0
+accept-encoding: gzip
+

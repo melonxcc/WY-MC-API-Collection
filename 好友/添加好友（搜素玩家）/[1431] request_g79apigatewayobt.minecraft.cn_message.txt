@@ -1,0 +1,11 @@
+POST /pe-get-user-achievement-basic-info h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: mu8too1hLyD767hh1
+x_trace_id: rMimTo62fihxRPa7hnBlrtk4BEb00Qpb
+content-type: application/json
+content-length: 33
+
+{"query_other_uid": "2972310800"}

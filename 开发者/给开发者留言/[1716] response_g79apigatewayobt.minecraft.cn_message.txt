@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:51:51 GMT
+content-type: application/json
+content-length: 662
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767329511816
+server-activity-time: 1767329511
+server-time: 1767329511
+start-exec-time: 1767329511781
+vary: Accept-Encoding
+x-trace-id: xjBzAuIxE1Zu8wWYmdKK3v3drbgRtjrs
+ntes-trace-id: 9207c0e3d08ae408:9207c0e3d08ae408:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"uid":2999956382,"nickname":"\u5fc6\u516e\u5f61\u66ae\u96e8","headImage":"https:\/\/g79-2.fp.ps.netease.com\/file\/69451dfdadfc7851cc9dc6427Zg4q8K207","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/68515d636612bb424681df81uQ0PwEvz06","chat_bubble_id":88,"background_id":0,"signature":"\u2740\u73a9\u79df\u8d41\u670d\u2740[\u8dd1\u9177\u6587\u660e]\u670d\u4e3b:    \u897f\u74dc\u5f61\u79e6\u98ce\n\u670d\u52a1\u5668\u53f7:48170608\u2740\u6b22\u8fce\u5927\u5bb6\u6e38\u73a9\n--\u66ae\u96e8","tLogout":"1767327043","tLogin":"1767326588","login_channel":"netease","pe_growth":{"exp":1856,"lv":41,"decorate":[],"msg_background_id":0,"chat_bubble_id":88,"is_vip":false,"is_vip_expr":false,"need_exp":2940},"other_uid":0,"online_status":"{\"status\":1,\"hint\":\"\"}","online_pcpe":2,"online_type":1,"main_city_no":0,"recharge_vip_info":{},"recharge_vip_level":0,"recharge_benefit_level":0,"moment_id":"68bc0a0b0f9512324b248ee5","public_flag":false,"cid":0,"mark":"","is_top":-1,"top_create_time":0,"top_update_time":0,"game_info":{"game-type":false,"game-id":false,"game-info":false}}]}

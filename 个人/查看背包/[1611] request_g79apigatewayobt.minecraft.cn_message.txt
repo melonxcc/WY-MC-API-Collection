@@ -1,0 +1,11 @@
+POST /pe-item/query/search-by-type/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: ovquu3sgOGl5fLqo1
+x_trace_id: SsJVnFRlGBqmG3zCJypmVRjtKLOFxwFF
+content-type: application/json
+content-length: 123
+
+{"second_type": 19, "effect_mtype": 5, "effect_stype": 5, "length": 30, "first_type": "2", "possess_first": 2, "offset": 0}

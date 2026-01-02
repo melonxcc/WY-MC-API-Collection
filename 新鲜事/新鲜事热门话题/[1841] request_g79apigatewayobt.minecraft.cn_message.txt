@@ -1,0 +1,11 @@
+POST /pe-get-user-setting-list h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: 7zhoIPruou5ovmjo1
+x_trace_id: DyhdHweoZZFXNFYGrBnQu3rfUWkpPtba
+content-type: application/json
+content-length: 142
+
+{"settings": ["skin_type", "skin_data", "persona_data", "screen_config", "outfit_type", "personal_open", "personal_ad_open", "personal_tags"]}

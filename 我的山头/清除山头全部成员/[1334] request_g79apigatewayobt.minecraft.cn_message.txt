@@ -1,0 +1,11 @@
+POST /domain-server/get-owner-invitations h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: rq8pqyg6db5oYD361
+x_trace_id: K1KzzTFaef3O0I8fzV8NzIzDP4HXOatG
+content-type: application/json
+content-length: 30
+
+{"sid": "4684366046798602394"}

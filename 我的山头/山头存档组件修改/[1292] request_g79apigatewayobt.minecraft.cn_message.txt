@@ -1,0 +1,9 @@
+GET /server-time h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+content-type: application/json
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: 7m94LLorYCnmOP441
+x_trace_id: 2RofBcFmzi2h6MbSDWlNUk3pBnoUqCVj
+

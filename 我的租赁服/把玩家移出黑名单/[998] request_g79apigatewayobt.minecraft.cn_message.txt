@@ -1,0 +1,11 @@
+POST /rental-server-player/query/search-by-server h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: fKo9Ybuuu20tvik91
+x_trace_id: swsck09lPF7QzhKWMXfxZgsFmdgD91v8
+content-type: application/json
+content-length: 112
+
+{"status": 0, "server_id": "4684271786255223982", "order_type": 1, "is_online": true, "length": 50, "offset": 0}

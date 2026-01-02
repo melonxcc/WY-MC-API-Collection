@@ -1,0 +1,21 @@
+h2 200
+server: Byte-nginx
+content-type: text/json; charset=utf-8
+content-length: 20
+access-control-allow-origin: *
+age: 75428
+cache-control: public, max-age=86400
+ntes-trace-id: 60896c7dc87b925a:60896c7dc87b925a:0:1
+x-bdcdn-cache-status: TCP_HIT
+x-request-id: 92b057200da589a49a7ed29445792eac
+x-request-ip: 2409:8a44:8e5e:6ca0:500b:772c:e6a2:e6b1
+x-response-cache: edge_hit
+x-response-cinfo: 2409:8a44:8e5e:6ca0:500b:772c:e6a2:e6b1
+x-trace-id: 1b989b79dfa6dc4ecb9396ca38d0b047
+x-tt-trace-tag: id=5
+date: Fri, 02 Jan 2026 03:02:37 GMT
+via: cache01.hazhengzhou-cm280
+access-control-expose-headers: *
+x-cache-ip: 2409:8c44:2:ff03:8000:0:b00:98
+
+{"review_status": 0}

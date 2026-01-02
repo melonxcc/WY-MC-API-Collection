@@ -1,0 +1,11 @@
+POST /user_bag/query_user_bag h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: Oa67Oe48aa6tIeqm1
+x_trace_id: CuMNXfdZ26CzYzkzYLtBgZ1kYXgsvaVB
+content-type: application/json
+content-length: 88
+
+{"first_type_list": [203, 112, 300, 116], "length": 100, "first_type": 203, "offset": 0}

@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 05:05:15 GMT
+content-type: application/json
+content-length: 407
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767330315700
+server-activity-time: 1767330315
+server-time: 1767330315
+start-exec-time: 1767330315651
+vary: Accept-Encoding
+x-trace-id: hScJYXwatV3ZjsobGkKh6eZwytvNcPj4
+ntes-trace-id: c14ccad57c83ae6f:c14ccad57c83ae6f:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"res_id":"4667180712407459312","res_name":"\u8239pvp","cur_num":0},{"res_id":"4632342013708071215","res_name":"\u7ef4\u5965\u65afPVP\u7248","cur_num":0},{"res_id":"4661364127734819303","res_name":"\u65b0\u6625\u56ed\u6797PVP","cur_num":0},{"res_id":"4658797018304065717","res_name":"\u7a7a\u5c9b\u751f\u5b58PVP","cur_num":0},{"res_id":"4655366225917251698","res_name":"\u8d4f\u91d1PVP","cur_num":0},{"res_id":"4649285892475651640","res_name":"\u5730\u57df\u6218\u4e89-PVP","cur_num":0},{"res_id":"4649086753766267779","res_name":"\u4e94\u884c\u516b\u5366PVP","cur_num":0},{"res_id":"4645199396443900794","res_name":"\u3010\u53f6\u5ca9\u3011\u5f13\u7bad\u7279\u8badPVP","cur_num":0},{"res_id":"4643107611751015595","res_name":"\u5efa\u7b51\u5de5\u5730PVP","cur_num":0},{"res_id":"4640627973439318355","res_name":"[pvp]\u671f\u672b\u5927\u4f5c\u6218","cur_num":0}],"total":202}

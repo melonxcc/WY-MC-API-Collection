@@ -1,0 +1,11 @@
+POST /get-general-mail-list/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: YTmvqymqr6t8rXXo1
+x_trace_id: 62myrtu1FB1xe9Cs8YFzAyrow13WT39R
+content-type: application/json
+content-length: 13
+
+{"mailid": 0}

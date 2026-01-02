@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 03:02:38 GMT
+content-type: application/json
+content-length: 687
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767322958009
+server-activity-time: 1767322958
+server-time: 1767322958
+start-exec-time: 1767322957946
+vary: Accept-Encoding
+x-trace-id: 5isYljuNgyE838riW0aKw3AYXS2kLYI7
+ntes-trace-id: a87ad9a68632cf02:a87ad9a68632cf02:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","summary_md5":"e56e2bbe9b06b8e08e0f6e2acebce471","entity":{"id":3017671351,"nickname":"\u98ce\u96e8\u9601\u5f61\u674e\u592a\u767d","signature":"\u73a9\u670d\u52a1\u5668\u52a0\u6211\u597d\u53cb \u670d\u52a1\u5668\u968f\u65f6\u53ef\u80fd\u88ab\u9501 \u4f1a\u5f00\u4ec5\u597d\u53cb\u53ef\u89c1","headImage":"https:\/\/g79-2.fp.ps.netease.com\/file\/6943d48898d02de108a3747cU581QiMs07","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/685d05d3eb5dc94b4d79e3952cw8dyaV06","moment_id":"6922c73f0da7a441b3ec108c","public_flag":false,"pe_growth":{"lv":28,"exp":286,"need_exp":760,"decorate":[],"is_vip":0},"user_game_info":{"game-type":false,"game-id":false,"game-info":false},"friend_recommend":1,"friend_apply":1,"tag":[{"tag_id":101,"tag_name":"\u751f\u5b58\u5927\u5e08","likes":0}],"is_developer":false,"mark":"","is_friend":false,"today_liked":[],"statis_data":[{"type":1,"value":192175,"visible":1},{"type":2,"value":1831,"visible":1},{"type":3,"value":0,"visible":1},{"type":4,"value":0,"visible":1},{"type":8,"value":142937,"visible":1},{"type":9,"value":28587,"visible":1},{"type":5,"value":8,"visible":1},{"type":6,"value":6,"visible":1},{"type":7,"value":"","visible":1}],"homepage_bg":0,"visit_card_bg":0,"city_no":0,"recharge_vip_level":3,"recharge_vip_info":{"1":3}}}

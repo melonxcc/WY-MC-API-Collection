@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:09:11 GMT
+content-type: application/json
+content-length: 845
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767326951160
+server-activity-time: 1767326951
+server-time: 1767326951
+start-exec-time: 1767326951113
+vary: Accept-Encoding
+x-trace-id: CEkhE8SSp7JWHZ6I2eiUJfshZJpRRHpA
+ntes-trace-id: 56d642dc526a31a9:56d642dc526a31a9:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"sid":"4684366046798602394","world_id":"","server_type":"domain","backup_id":"1","backup_ts":"1767326950","backup_name":"\u6211\u7684\u4e16\u754c","server_properties":{"pvp":true,"hostnum":8000,"GameType":0,"gamemode":0,"hardcore":false,"language":"zh_CN","owner-id":3019702719,"Generator":1,"LevelName":"\u6211\u7684\u4e16\u754c","alwaysday":false,"domobloot":true,"server-id":4684366046798602394,"RandomSeed":2996513492885211262,"difficulty":2,"dofiretick":true,"level-name":"world","level-seed":"","level-type":"DEFAULT","spawn-npcs":true,"white-list":true,"domain-game":true,"dotiledrops":true,"max-players":2,"mobgriefing":true,"server-name":"\u5c71\u5934\u540d\u5b57\u4fee\u6539","tntexplodes":true,"allow-cheats":false,"doentitydrops":true,"domobspawning":true,"keepinventory":false,"spawn-animals":true,"doweathercycle":true,"force-gamemode":false,"spawn-monsters":true,"dodaylightcycle":true,"randomtickspeed":1,"showcoordinates":false,"spawn-protection":16,"bonusChestEnabled":0,"data_driven_items":false,"data_driven_biomes":false,"quantized-position":"true","generate-structures":true,"naturalregeneration":true,"startWithMapEnabled":0,"commandblocksenabled":true,"enable-command-block":false,"respawnblocksexplode":true,"compression-algorithm":"zlibstream","upcoming_creator_features":false,"villager_trades_rebalance":false,"netease-official-client-mods":[],"default-player-permission-level":"visitor"},"active_components":[],"world_inited":"0","update_time":"1767326951","game_mode":0,"version":"1.21.1"}}

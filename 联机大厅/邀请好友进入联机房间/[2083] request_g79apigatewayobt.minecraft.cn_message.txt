@@ -1,0 +1,11 @@
+POST /interconn/web/activtiy/record-user-action h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: m78467uur2m7Oaor1
+x_trace_id: 50uSk548sD2pADatIzei8GeStduhE6xk
+content-type: application/json
+content-length: 23
+
+{"action_type": "chat"}

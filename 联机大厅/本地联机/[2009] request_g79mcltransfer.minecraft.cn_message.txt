@@ -1,0 +1,11 @@
+POST /room-related h2
+host: g79mcltransfer.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 
+user-token: 
+x_trace_id: dX408OVHruEELJWYi6dEnVDvUyAWUj4O
+content-type: application/json
+content-length: 47
+
+{"total": 60, "version": 39, "uid": 2876973428}

@@ -1,0 +1,9 @@
+GET //message/apps/x19/client/activity_messages?num=10&uid=6623616af56fc708529be0f2&page=1 h2
+host: x19-pyq.webcgi.163.com
+accept-encoding: gzip
+content-type: application/json
+user-agent: libhttpclient/1.0.0.0
+user-id: 
+user-token: 
+x_trace_id: LFM7I6gi7zd4mtQ0nUC22yOXmBZV3FrE
+

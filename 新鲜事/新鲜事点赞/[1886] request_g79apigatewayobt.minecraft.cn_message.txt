@@ -1,0 +1,11 @@
+POST /user-like-moment h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: Pem7LT3vefooovt91
+x_trace_id: YzpS04yIw07KunTvuORyZ9kpHTdVDT34
+content-type: application/json
+content-length: 62
+
+{"msg_id": "6955ccaaaa2d264707a4ed0c", "push_uid": 2669504307}

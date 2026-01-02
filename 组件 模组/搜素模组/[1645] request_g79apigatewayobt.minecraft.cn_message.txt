@@ -1,0 +1,11 @@
+POST /pe-item/query/search-by-keyword/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: uoumqo6tdeutNLx11
+x_trace_id: LEeIAsXVu1uOIIryZj7TwuuQPPwZWi26
+content-type: application/json
+content-length: 203
+
+{"second_type": [], "official_skin": 0, "filter_domain_server_item": 0, "sort_type": 0, "first_type": 0, "offset": 0, "keyword": "\u7ea2\u77f3", "price_type": 0, "init": 0, "channel_id": 5, "length": 24}

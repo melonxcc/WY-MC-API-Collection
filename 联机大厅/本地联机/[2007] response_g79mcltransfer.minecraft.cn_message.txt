@@ -1,0 +1,13 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 05:09:13 GMT
+content-type: application/json
+content-length: 565
+access-control-allow-methods: GET,POST,OPTIONS
+access-control-allow-origin: *
+access-control-max-age: 3600
+content-encoding: gzip
+x-trace-id: ydjE3k6tMQl8LUR9K8ADkiCzQjnZts6f
+ntes-trace-id: 758c21961ba779e4:758c21961ba779e4:0:1
+
+{"code":0,"list":[{"hid":2894038588,"rid":316189,"name":"316189","type":0,"cnt":2,"tag_ids":[],"need_password":false,"slogan":"轻松休闲，快乐游戏","members":[2894038588,2971016499],"recommend_v2":false,"mod_id_list":[4679479370303440517,4646694800164136047,4675425401636889822,4658609778288380383,4649445072350782676],"owner_ping":2,"perf_lv":3,"room_unique_id":"1358022454263185","cap":10,"srv":8417,"tips":"\u0000\u000cOlJXaTxTBQA=\u0000\u0000\u0004test\u0000\u0000'","version":39,"platform":2,"item_ids":["4679479370303440517","4646694800164136047","4675425401636889822","4658609778288380383","4649445072350782676","4671113332828335022","4665295795146133672","4652295714559032957","4634134309906527450","4670334804393652813","4655961465167086246","4656931472560653441","4672046797245496755","4682811346667989017"],"developer_id":0,"level":0,"pvp":0,"permission":0,"created_at":1767330395}]}

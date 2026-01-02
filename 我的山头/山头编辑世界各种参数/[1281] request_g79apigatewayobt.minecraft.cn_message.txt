@@ -1,0 +1,11 @@
+POST /domain-server/update-server-game-settings h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: fSjsdLomdPlgaPoo1
+x_trace_id: cRwlimeEknOHCXYsNxKYYcuwgoNJ82vf
+content-type: application/json
+content-length: 1451
+
+{"server_properties": {"pvp": true, "quantized-position": "true", "enable-command-block": false, "Generator": 1, "spawn-animals": true, "max-players": 2, "GameType": 2, "naturalregeneration": true, "domain-game": true, "tntexplodes": true, "villager_trades_rebalance": true, "hardcore": false, "alwaysday": false, "showcoordinates": true, "RandomSeed": 5818670695542502754, "bonusChestEnabled": 0, "respawnblocksexplode": true, "server-name": "\u5c71\u5934\u540d\u5b57\u4fee\u6539", "data_driven_biomes": true, "gamemode": 0, "randomtickspeed": 1, "commandblocksenabled": true, "data_driven_items": true, "level-type": "DEFAULT", "domobloot": true, "hostnum": 8000, "upcoming_creator_features": true, "dofiretick": true, "dotiledrops": true, "spawn-protection": 16, "keepinventory": false, "compression-algorithm": "zlibstream", "generate-structures": true, "difficulty": 0, "default-player-permission-level": "visitor", "allow-cheats": true, "dodaylightcycle": true, "mobgriefing": true, "spawn-monsters": true, "language": "zh_CN", "force-gamemode": false, "spawn-npcs": true, "domobspawning": true, "server-id": 4684366046798602394, "netease-official-client-mods": ["10000003", "10000001"], "startWithMapEnabled": 0, "white-list": true, "level-name": "world", "LevelName": "\u4e16\u754c\u540d\u5b57\u4fee\u6539", "owner-id": 3019702719, "level-seed": "", "doweathercycle": true, "doentitydrops": true}, "backup_id": 1, "sid": "4684366046798602394"}

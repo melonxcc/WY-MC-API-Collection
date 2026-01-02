@@ -1,0 +1,10 @@
+GET /file/6852304e2606f95e3f7b1b6aAvjOejKR06/review_status h2
+host: x19.fp.ps.netease.com
+accept-encoding: gzip
+cache-control: no-cache
+content-type: application/json
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: uy2oef55qmt4eyD71
+x_trace_id: CPhPkQwLEPw5E1FCousbQGbTm2m8WYJO
+

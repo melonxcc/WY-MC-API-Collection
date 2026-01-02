@@ -1,0 +1,11 @@
+POST /user-moment-report h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: NGg86CFpuzk5Oa671
+x_trace_id: 7NlXr2G3QNDeyDNkQ2Qad5Gqqw4YHEh5
+content-type: application/json
+content-length: 201
+
+{"msg": {"groupName": "\u4fee\u6539\u7fa4\u7ec4\u540d\u5b57", "type": "\u7fa4\u7ec4", "groupid": "4684865225219631336", "owner_uid": "3019702719"}, "type": "\u8d44\u6599\u80cc\u666f\u56fe\u8fdd\u89c4"}

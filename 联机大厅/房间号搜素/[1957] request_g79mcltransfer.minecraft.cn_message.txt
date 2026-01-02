@@ -1,0 +1,11 @@
+POST /single-room-info h2
+host: g79mcltransfer.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 
+user-token: 
+x_trace_id: xAyDrUsnD3bhGMMFe642kX7Dg9MsrJFH
+content-type: application/json
+content-length: 34
+
+{"rid": 619326, "hid": 2924268761}

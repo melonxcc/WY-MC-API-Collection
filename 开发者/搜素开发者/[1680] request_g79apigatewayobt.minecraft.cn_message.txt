@@ -1,0 +1,11 @@
+POST /salog h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+no_body: 1
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: YS187mn6bS0mdb581
+content-type: text/plain
+content-length: 194
+
+{"type": "launcher_devmain_page_view", "data": {"jump_info": "", "jump_type": "", "developer_name": "\u98ce\u7cfb\u5927\u672c\u8425", "developer_id": 8462472309, "cert_name": "", "cert_id": ""}}

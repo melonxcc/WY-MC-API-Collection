@@ -1,0 +1,11 @@
+POST /pe-item-detail-v2 h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: 6HVooygtPa5tLT371
+x_trace_id: PK0gLVlQclU1lqIYrm7geEiMHuikClQK
+content-type: application/json
+content-length: 110
+
+{"item_id": "4674006855311057321", "channel_id": 5, "need_record": 0, "source": 3, "need_wish_friend_list": 1}

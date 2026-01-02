@@ -1,0 +1,11 @@
+POST /friend-ship/intimacy-reply h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: 6yw5LXx4uHd1vHT61
+x_trace_id: t7ytxEqXed7Ay6X5GOzMxVpcxbLpkN7p
+content-type: application/json
+content-length: 41
+
+{"reply_uid": 2713526848, "accept": true}

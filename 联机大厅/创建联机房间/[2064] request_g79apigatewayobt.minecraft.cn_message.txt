@@ -1,0 +1,11 @@
+POST /user-else-detail-many/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: ri3mOjTqKDhprSHm1
+x_trace_id: DGORpvGN6vcx5Mf1kBYDA0fdOcI4r5eA
+content-type: application/json
+content-length: 53
+
+{"is_need_recharge_benefit": 1, "uids": "2876973428"}

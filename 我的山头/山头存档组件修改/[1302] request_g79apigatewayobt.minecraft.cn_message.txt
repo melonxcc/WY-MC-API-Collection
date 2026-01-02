@@ -1,0 +1,12 @@
+POST /pe-item/query/search-by-id-list h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+hpack: 1
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: aex3dCyueDj9YP671
+x_trace_id: DKYcGjZjzOhbOgYypXz7Nw7RgreDjDlk
+content-type: application/json
+content-length: 78
+
+{"channel_id": 5, "item_id_list": ["10000001", "10000003"], "is_refund": true}

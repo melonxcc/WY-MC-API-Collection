@@ -1,0 +1,11 @@
+POST /user-comment-moment h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: vzlsoq547654eWg91
+x_trace_id: UMEjIyNclPSgbvwyOhPNn885bfZOpzu6
+content-type: application/json
+content-length: 201
+
+{"content": "\u65b0\u9c9c\u4e8b\u8bc4\u8bba", "push_uid": "2883447929", "fid": 2883447929, "commentid": "", "image": "", "msg_id": "6956074ad6c2324734b0f251", "src_comment_id": "", "commented_uid": ""}

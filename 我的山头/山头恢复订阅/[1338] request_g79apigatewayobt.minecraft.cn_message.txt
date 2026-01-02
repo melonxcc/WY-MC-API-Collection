@@ -1,0 +1,11 @@
+POST /user-currency-new/query h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: rTSoeLo9uy0p6nzs1
+x_trace_id: 0RIGtxpQp0869oMqYCtkHxJjJlU7Ubd4
+content-type: application/json
+content-length: 49
+
+{"currency_list": [{"type": "diamond", "id": 2}]}

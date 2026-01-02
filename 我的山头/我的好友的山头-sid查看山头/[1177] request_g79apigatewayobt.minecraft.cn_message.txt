@@ -1,0 +1,11 @@
+POST /domain-server/get-server-detail h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: r318eG3vLTwomrqo1
+x_trace_id: kIcCaTgfoeoz1vfq27ADt3h1ReuRrnV1
+content-type: application/json
+content-length: 30
+
+{"sid": "4683957879133920229"}

@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:27:33 GMT
+content-type: application/json
+content-length: 713
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767328053359
+server-activity-time: 1767328053
+server-time: 1767328053
+start-exec-time: 1767328053298
+vary: Accept-Encoding
+x-trace-id: TgPYHuGe8oAZ6nrW1QRHEtRP2nmwQaoq
+ntes-trace-id: 67b6f4a4a88381f1:67b6f4a4a88381f1:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","summary_md5":"240c6db5e3cbfad0c2ee943c3eab19df","entities":[27,"uid","nickname","headImage","frame_id","chat_bubble_id","background_id","signature","tLogout","tLogin","login_channel","pe_growth","other_uid","online_status","online_pcpe","online_type","main_city_no","recharge_vip_info","recharge_vip_level","recharge_benefit_level","moment_id","public_flag","cid","mark","is_top","top_create_time","top_update_time","game_info",2658106197,"skjshsuzuw","https:\/\/x19.fp.ps.netease.com\/file\/68523032068eed682dd404d6wdKHrm1B06","https:\/\/x19.fp.ps.netease.com\/file\/61d6be2aeace070efc63cdaeoIGf2OhK03",69,0,"1","1766155274","1766153730","4399com",{"exp":2068,"lv":47,"decorate":[21],"msg_background_id":0,"chat_bubble_id":69,"is_vip":false,"is_vip_expr":false,"need_exp":4940},"510622549","",0,2,0,{"1":5,"5":1,"6":1,"7":1},5,3,null,false,0,"",-1,0,0,[],2970599606,"\u98ce\u827e\u535c","https:\/\/x19.fp.ps.netease.com\/file\/68c1393e68f6d23e781d45d5aGstAFhA06","http:\/\/x19.fp.ps.netease.com\/file\/685bc16fcc2ae0599baa650eLhk1ffEU06",75,0,"\u3002\u3002\u3002","1767265950","1767265158","netease",{"exp":0,"lv":50,"decorate":[],"msg_background_id":0,"chat_bubble_id":75,"is_vip":false,"is_vip_expr":false,"need_exp":6230},0,"",0,1,0,{"1":4},4,3,"6124ad80fcd24f3e240c31c9",false,0,"",-1,0,0,[]]}

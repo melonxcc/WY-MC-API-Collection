@@ -1,0 +1,11 @@
+POST /user-detail/query/other h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2711443638
+user-token: r3zsISj6Oa9oPnV81
+x_trace_id: 9W4cB2WOM5A4EFSgH7inzzhv6pP9Y5Oa
+content-type: application/json
+content-length: 58
+
+{"is_need_recharge_benefit": 0, "entity_id": "3032003359"}

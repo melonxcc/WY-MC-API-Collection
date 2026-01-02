@@ -1,0 +1,11 @@
+POST /flash-sale/order h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: db6qOOs4qjmurykp1
+x_trace_id: t1mVo1YSmYz7GBCVgKXGP4fsX21UBF7r
+content-type: application/json
+content-length: 36
+
+{"sale_id": 20260102, "is_order": 1}

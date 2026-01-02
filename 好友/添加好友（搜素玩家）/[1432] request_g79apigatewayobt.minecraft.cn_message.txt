@@ -1,0 +1,11 @@
+POST /user-stat/get-user-state h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: uoo5m6t9anRt7GBo1
+x_trace_id: ejsFH6FJyDogZTysfeMQM7RKTF1qAt59
+content-type: application/json
+content-length: 27
+
+{"search_id": "2972310800"}

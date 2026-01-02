@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:42:49 GMT
+content-type: application/json
+content-length: 409
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767328969370
+server-activity-time: 1767328969
+server-time: 1767328969
+start-exec-time: 1767328969360
+vary: Accept-Encoding
+x-trace-id: SiBntfCIhqGdNUW5bi131D5NnZPNsdPd
+ntes-trace-id: efcb6335b3d5fdde:efcb6335b3d5fdde:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","summary_md5":"8635f7a0d0850b8d072248e6f540d1b0","entity":{"pet_num":1,"pet_name":"\u68a8\u72f8","skin_info":{"is_activity":0,"name":"\u68a8\u72f8","size_x":1,"size_y":1,"shadow_x":0,"shadow_y":0,"rarity":40,"material":"cs_mhfox_s3guofeng","icon":"https:\/\/x19.fp.ps.netease.com\/file\/677ab99bc0c1673fd3cad0d5U2FriL0z06","preview_icon":"https:\/\/x19.fp.ps.netease.com\/file\/677ab99bc0c1673fd3cad0d5U2FriL0z06","score":900,"type":5,"desc":"\u68a8\u72f8","buy_num":0,"category_id":8,"online_time":"2025-01-10 10:00:00","update_time":"2025-01-10 10:00:00","offset_x":0,"offset_y":30,"scale":1.4,"skin_id":10162,"effect":"{}"},"action_ids":[]}}

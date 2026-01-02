@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 05:03:49 GMT
+content-type: application/json
+content-length: 782
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767330229338
+server-activity-time: 1767330229
+server-time: 1767330229
+start-exec-time: 1767330229225
+vary: Accept-Encoding
+x-trace-id: TYMJbTRYw39Nd1e1ptjzGCaQYWTV7G8p
+ntes-trace-id: cdf8fa0f57dff97a:cdf8fa0f57dff97a:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"rooms":[{"room_id":4684863711390981841,"room_name":"3994","slogan":"\u6765\u548c\u6211\u4e00\u8d77\u73a9\u5427\uff01","res_id":4674188872992911923,"max_num":10,"player_count":10,"visibility":0,"allow_save":0,"save_id":"6g1enhs0s5apivsew2nusg","owner_id":2912753281,"owner_name":"\u6f9c\u82e5\u6c50\u4e00\u6296\u97f3","timestamp":1767322363,"world_id":"qiltxiyjtjozbxgaohqx1a","server_type":"guian","version":"1.21.2","is_competitive":0,"platform":0,"min_level":0,"lobby_manifest_version":"0.0.0ad686f1-82d9-42ec-b0bd-34632623c2d3","behaviour_uuid":"08da3d52-80cf-40be-b926-880d7293423f","playing_uuid":"5fbbaaaf-183e-462d-b7d7-babfc39ae661","team_id":0,"chat_group_id":4684863711489782010,"chat_group_ready":1,"lock":false},{"room_id":4684865182794291496,"room_name":"69298","slogan":"\u6765\u548c\u6211\u4e00\u8d77\u73a9\u5427\uff01","res_id":4674188872992911923,"max_num":10,"player_count":10,"visibility":0,"allow_save":0,"save_id":"ua1sl2lmrqo21tq67iwc4q","owner_id":2668259803,"owner_name":"\u7ec8\u7ed3\u8005PVP\u5927\u795e","timestamp":1767328111,"world_id":"q4edx2eyqm1rfvsvxldmew","server_type":"guian","version":"1.21.2","is_competitive":0,"platform":0,"min_level":0,"lobby_manifest_version":"0.0.0ad686f1-82d9-42ec-b0bd-34632623c2d3","behaviour_uuid":"08da3d52-80cf-40be-b926-880d7293423f","playing_uuid":"5fbbaaaf-183e-462d-b7d7-babfc39ae661","team_id":0,"chat_group_id":4684865182876639624,"chat_group_ready":1,"lock":false},{"room_id":4684865549972337362,"room_name":"63939","slogan":"\u6765\u548c\u6211\u4e00\u8d77\u73a9\u5427\uff01","res_id":4679379621461689169,"max_num":2,"player_count":2,"visibility":0,"allow_save":0,"save_id":null,"owner_id":2855916515,"owner_name":"KFC\u4e44\u98ce\u8fc7\u65e0\u75d5","timestamp":1767329545,"world_id":"za1w1elrsm2awkrhbhrrvg","server_type":"guian_new","version":"1.21.2","is_competitive":0,"platform":0,"min_level":0,"lobby_manifest_version":"","behaviour_uuid":"","playing_uuid":"","team_id":0,"chat_group_id":4684865550075318716,"chat_group_ready":1,"lock":false}]}}

@@ -1,0 +1,11 @@
+POST /salog h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+no_body: 1
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: dOovmrp9Pbs5m2jq1
+content-type: text/plain
+content-length: 496
+
+{"data": {"from_zone": 0, "campaign_id": 1325288930, "role_id": "3019702719", "rec_role_info": [{"info": ["\u751f\u5b58\u5927\u5e08"], "reason": 12, "id": 3029026221}, {"info": ["\u751f\u5b58\u5927\u5e08"], "reason": 12, "id": 3025358564}, {"info": ["\u751f\u5b58\u5927\u5e08"], "reason": 12, "id": 3018513044}, {"info": ["\u751f\u5b58\u5927\u5e08"], "reason": 12, "id": 3015818374}, {"info": ["\u79df\u8d41\u670d"], "reason": 3, "id": 2650228645}], "state": 0, "tag": 1}, "type": "NewFriendRec"}

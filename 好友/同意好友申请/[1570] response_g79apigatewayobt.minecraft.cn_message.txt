@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:40:01 GMT
+content-type: application/json
+content-length: 1167
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767328801678
+server-activity-time: 1767328801
+server-time: 1767328801
+start-exec-time: 1767328801574
+vary: Accept-Encoding
+x-trace-id: XWBfZ3D5PCq4feuBu9lclK4a4a0UwBHh
+ntes-trace-id: 764574a1a3be81e9:764574a1a3be81e9:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","summary_md5":"0c736563ee9c2b85203a3b38b4dc9981","entity":{"id":2948095270,"nickname":"Ankino","signature":"\u6027\u522b\u7537\uff0c\u751f\u65e512\uff0c26\u3002\u5f00\u53d1\u8005\u8d26\u53f7:\u661f\u9645\u96c6\u56e2\u3002\uff08\u6ca1\u53d1\u8868\u8fc7\u6a21\u7ec4\uff09 \n","headImage":"https:\/\/g79-2.fp.ps.netease.com\/file\/6955d4727c094241372c303cDpdFQXtc07","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/684c06fd976b4efd0640c897z4hApiRd06","moment_id":"67ceefb2204374044259684b","public_flag":false,"pe_growth":{"lv":29,"exp":106,"need_exp":830,"decorate":[],"is_vip":0},"user_game_info":{"game-type":"1","game-id":"464449","game-info":"{\"room_name\": \"464449\", \"pvp\": 1, \"min_level\": 0, \"item_ids\": [\"4648202448785560509\", \"4672543369411342845\", \"4677653728618123498\", \"4666353902960027665\", \"4680468340672681520\", \"4663652983825091846\", \"4681729339706965356\", \"4667218959490738237\", \"4683823933685767337\", \"4682767719369862023\"], \"protocol_id\": 39, \"lobbyType\": 1, \"level_id\": \"NkRXaYtmGwA=\", \"privacy_type\": 1, \"game_type\": 0, \"gameType\": \"TanLobbyServer\", \"max_count\": 5, \"platform\": 0, \"room_id\": 464449, \"voice\": 0, \"id\": 464449, \"tags\": [], \"owner_id\": 2948095270}"},"friend_recommend":1,"friend_apply":1,"tag":[{"tag_id":101,"tag_name":"\u751f\u5b58\u5927\u5e08","likes":0},{"tag_id":205,"tag_name":"10\u540e","likes":0},{"tag_id":207,"tag_name":"\u6469\u7faf\u5ea7","likes":0},{"tag_id":102,"tag_name":"\u5efa\u7b51\u5de8\u5320","likes":0}],"is_developer":{"developer_id":"8608288926","uid":"2948095270","username":"qwe15832388940qwe@163.com"},"mark":"","is_friend":true,"today_liked":[],"statis_data":[{"type":1,"value":735397,"visible":1},{"type":2,"value":103019,"visible":1},{"type":3,"value":172205,"visible":1},{"type":4,"value":177892,"visible":1},{"type":8,"value":4666319,"visible":1},{"type":9,"value":18371,"visible":1},{"type":5,"value":32,"visible":1},{"type":6,"value":479,"visible":1},{"type":7,"value":"","visible":1}],"homepage_bg":0,"visit_card_bg":0,"city_no":0,"recharge_vip_level":3,"recharge_vip_info":{"1":3},"lbs_info":{"province":"\u6cb3\u5317\u7701","city":"\u5f20\u5bb6\u53e3\u5e02","area":"\u6000\u5b89\u53bf"}}}

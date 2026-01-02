@@ -1,0 +1,9 @@
+GET //message/apps/x19/client/hot_categories?uid=6623616af56fc708529be0f2 h2
+host: x19-pyq.webcgi.163.com
+accept-encoding: gzip
+content-type: application/json
+user-agent: libhttpclient/1.0.0.0
+user-id: 
+user-token: 
+x_trace_id: DE8yI2yUgA0z2g7UtUDje8dvSEwQelFf
+

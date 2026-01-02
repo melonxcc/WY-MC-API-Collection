@@ -1,0 +1,11 @@
+POST /pe-developer-homepage/load_items_by_developer_info_id h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 2876973428
+user-token: aThoafs8anSvaOrr1
+x_trace_id: CaR8nhPo2rrOJgpSOLpQyXxysiUSr4NE
+content-type: application/json
+content-length: 96
+
+{"channel_id": 5, "length": 10, "first_type": 8, "developer_info_id": "8462472309", "offset": 0}

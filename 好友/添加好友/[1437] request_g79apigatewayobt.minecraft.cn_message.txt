@@ -1,0 +1,11 @@
+POST /user-addme-friends/ h2
+host: g79apigatewayobt.minecraft.cn
+accept-encoding: gzip
+user-agent: libhttpclient/1.0.0.0
+user-id: 3019702719
+user-token: miyvKK8pae8taa551
+x_trace_id: en33m8Vi1CuGgtV27buXy69mDhkYSSiJ
+content-type: application/json
+content-length: 2
+
+{}

@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:37:28 GMT
+content-type: application/json
+content-length: 452
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767328648357
+server-activity-time: 1767328648
+server-time: 1767328648
+start-exec-time: 1767328648345
+vary: Accept-Encoding
+x-trace-id: IWrZHg5SPCl37cFm74oq8t7B3Ou20EAK
+ntes-trace-id: ec4ddd945ccbd9b8:ec4ddd945ccbd9b8:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","summary_md5":"6136adfa8e37aad8b24d2923b825ce51","entities":[{"uid":2948095270,"nickname":"Ankino","headImage":"https:\/\/g79-2.fp.ps.netease.com\/file\/6955d4727c094241372c303cDpdFQXtc07","frame_id":"https:\/\/x19.fp.ps.netease.com\/file\/684c06fd976b4efd0640c897z4hApiRd06","apply_comment":"Ankino","apply_message":"\u597d\u53cb\u641c\u7d22","apply_time":"1767270245","pe_growth":{"exp":106,"lv":29,"decorate":[],"msg_background_id":0,"chat_bubble_id":95,"is_vip":false,"is_vip_expr":false,"need_exp":830},"moment_id":"67ceefb2204374044259684b","public_flag":false,"recharge_vip_info":{"1":3},"recharge_vip_level":3,"recharge_benefit_level":3}]}

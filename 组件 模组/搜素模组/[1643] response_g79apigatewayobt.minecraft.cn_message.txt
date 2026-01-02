@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:44:26 GMT
+content-type: application/json
+content-length: 298
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767329066018
+server-activity-time: 1767329066
+server-time: 1767329066
+start-exec-time: 1767329065957
+vary: Accept-Encoding
+x-trace-id: 6JGOxfV11KjsDBfCqeC9WDn2VnmZ2w88
+ntes-trace-id: db5689291549ee02:db5689291549ee02:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entity":{"tag":1,"campaign_id":1829183636,"res":[{"rec_info":"res","id":0,"content":"\u7ea2\u77f3\u79d1\u6280\u522b\u5885X","source":"medium"},{"rec_info":"1pre","id":1,"content":"\u7ea2\u77f3\u519b\u68b0\u5e93","source":"medium"},{"rec_info":"1pre","id":2,"content":"\u7ea2\u77f3\u673a\u68b0\u5e93","source":"medium"},{"rec_info":"res","id":3,"content":"\u7edd\u5bf9\u9632\u5fa1\uff1a\u7ea2\u77f3\u79d1\u6280.\u751f\u5b58\u5821\u5792","source":"medium"},{"rec_info":"1pre","id":4,"content":"\u7ea2\u77f3\u5de5\u4f5c\u5ba4","source":"medium"},{"rec_info":"1pre","id":5,"content":"\u7ea2\u77f3\u6d32\u884c\u52a8","source":"medium"},{"rec_info":"1pre","id":7,"content":"\u7ea2\u77f3\u516c\u53f8","source":"medium"},{"rec_info":"1pre","id":8,"content":"\u7ea2\u77f3\u519b\u68b0","source":"medium"}]}}

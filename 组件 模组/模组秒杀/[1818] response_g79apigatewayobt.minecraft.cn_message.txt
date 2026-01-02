@@ -1,0 +1,18 @@
+h2 200
+server: nginx
+date: Fri, 02 Jan 2026 04:57:48 GMT
+content-type: application/json
+content-length: 225
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-max-age: 1800
+content-encoding: gzip
+end-exec-time: 1767329868712
+server-activity-time: 1767329868
+server-time: 1767329868
+start-exec-time: 1767329868693
+vary: Accept-Encoding
+x-trace-id: QpH0XhDQ4OsjvHaM8ewbgdRFztVJFlJ4
+ntes-trace-id: 67d259bb5c8ff224:67d259bb5c8ff224:0:1
+
+{"code":0,"message":"\u6b63\u5e38\u8fd4\u56de","details":"","entities":[{"begin_at":"1767355200","end_at":"1767369599","fixed_price":"100","max_cnt":"10000","item_id":"4684126593296758048","is_order":0},{"begin_at":"1767441600","end_at":"1767455999","fixed_price":"100","max_cnt":"10000","item_id":"4677282003391057291","is_order":0},{"begin_at":"1767528000","end_at":"1767542399","fixed_price":"100","max_cnt":"10000","item_id":"4684145935473622793","is_order":0}]}
